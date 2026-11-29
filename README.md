@@ -1,14 +1,14 @@
 # 🚀 LeetCode Historical Solutions — DSA Learning & Reference Library
 
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-893-2ea44f?style=for-the-badge&logo=leetcode)](./INDEX.md)
-[![Easy](https://img.shields.io/badge/Easy-238-00b8a3?style=for-the-badge)](./INDEX.md)
-[![Medium](https://img.shields.io/badge/Medium-491-ffc01e?style=for-the-badge)](./INDEX.md)
-[![Hard](https://img.shields.io/badge/Hard-164-ff375f?style=for-the-badge)](./INDEX.md)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-916-2ea44f?style=for-the-badge&logo=leetcode)](./INDEX.md)
+[![Easy](https://img.shields.io/badge/Easy-252-00b8a3?style=for-the-badge)](./INDEX.md)
+[![Medium](https://img.shields.io/badge/Medium-499-ffc01e?style=for-the-badge)](./INDEX.md)
+[![Hard](https://img.shields.io/badge/Hard-165-ff375f?style=for-the-badge)](./INDEX.md)
 [![Languages](https://img.shields.io/badge/Languages-7-007ec6?style=for-the-badge)](#-programming-languages-available)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Yash08official-181717?style=for-the-badge&logo=github)](https://github.com/Yash08official)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-yashwasankar008-ffa116?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/yashwasankar008/)
 
-Welcome to **LeetCode Historical Solutions**, a structured, textbook-style **Data Structures, Algorithms, SQL, and JavaScript Reference Library** containing **893 solved LeetCode problems** with original source implementations and comprehensive per-problem technical documentation.
+Welcome to **LeetCode Historical Solutions**, a structured, textbook-style **Data Structures, Algorithms, SQL, and JavaScript Reference Library** containing **916 solved LeetCode problems** with original source implementations and comprehensive per-problem technical documentation.
 
 👉 **[Browse the Complete Problem & Topic Index (`INDEX.md`)](./INDEX.md)**
 
@@ -38,27 +38,27 @@ Each folder in this repository marks a concrete milestone—from foundational ha
 
 | Difficulty | Solved Count | Percentage |
 | :--- | :---: | :---: |
-| 🟢 **Easy** | **238** | 26.65% |
-| 🟡 **Medium** | **491** | 54.98% |
-| 🔴 **Hard** | **164** | 18.37% |
-| **Total Verified Problems** | **893** | **100.00%** |
+| 🟢 **Easy** | **252** | 27.51% |
+| 🟡 **Medium** | **499** | 54.48% |
+| 🔴 **Hard** | **165** | 18.01% |
+| **Total Verified Problems** | **916** | **100.00%** |
 
 ---
 
 ## 💻 Programming Languages Available
 
-All **893** original solution files are preserved untouched across **7** languages:
+All **916** original solution files are preserved untouched across **7** languages:
 
 | Language | Extension | Solutions | Share | Primary Problem Domains |
 | :--- | :---: | :---: | :---: | :--- |
-| **Java** | `.java` | **626** | 70.10% | Core DSA, Graphs, Trees, Dynamic Programming, Heaps, Contest Problems |
-| **JavaScript** | `.js` | **193** | 21.61% | Core DSA, Strings/Arrays, Closures, Promises, Functional Utilities |
-| **SQL (MySQL)** | `.sql` | **60** | 6.72% | Relational Joins, Window Functions, Aggregations, Subqueries |
-| **Python 3** | `.py` | **6** | 0.67% | Simulation, String Cost Shifts, Segment Trees, Grid DP, Binary Search Trees |
-| **C++** | `.cpp` | **3** | 0.34% | Sweep-Line Geometry, Grid Path Counting, Heavy-Light / Tree Queries |
+| **Java** | `.java` | **648** | 70.74% | Core DSA, Graphs, Trees, Dynamic Programming, Heaps, Contest Problems |
+| **JavaScript** | `.js` | **193** | 21.07% | Core DSA, Strings/Arrays, Closures, Promises, Functional Utilities |
+| **SQL (MySQL)** | `.sql` | **61** | 6.66% | Relational Joins, Window Functions, Aggregations, Subqueries |
+| **Python 3** | `.py` | **6** | 0.65% | Simulation, String Cost Shifts, Segment Trees, Grid DP, Binary Search Trees |
+| **C++** | `.cpp` | **3** | 0.33% | Sweep-Line Geometry, Grid Path Counting, Heavy-Light / Tree Queries |
 | **TypeScript** | `.ts` | **1** | 0.11% | Typed Matrix Frequency Analysis (`2965`) |
-| **Bash** | `.sh` | **4** | 0.45% | Stream Processing, Text File Manipulation, Unix Utilities (`0195`) |
-| **Total** | — | **893** | **100.00%** | — |
+| **Bash** | `.sh` | **4** | 0.44% | Stream Processing, Text File Manipulation, Unix Utilities (`0195`) |
+| **Total** | — | **916** | **100.00%** | — |
 
 ---
 
@@ -102,7 +102,7 @@ LeetCode-Historical-Solutions/
 | [`201-300/`](./201-300) | **65** | 21 | 32 | 12 | [View in INDEX](./INDEX.md#range-201-300-65-problems) |
 | [`301-400/`](./301-400) | **73** | 14 | 44 | 15 | [View in INDEX](./INDEX.md#range-301-400-73-problems) |
 | [`401-500/`](./401-500) | **82** | 21 | 45 | 16 | [View in INDEX](./INDEX.md#range-401-500-82-problems) |
-| [`501-600/`](./501-600) | **53** | 15 | 29 | 9 | [View in INDEX](./INDEX.md#range-501-600-53-problems) |
+| [`501-600/`](./501-600) | **75** | 29 | 37 | 9 | [View in INDEX](./INDEX.md#range-501-600-75-problems) |
 | [`601-700/`](./601-700) | **25** | 6 | 6 | 13 | [View in INDEX](./INDEX.md#range-601-700-25-problems) |
 | [`701-800/`](./701-800) | **32** | 3 | 8 | 21 | [View in INDEX](./INDEX.md#range-701-800-32-problems) |
 | [`801-900/`](./801-900) | **23** | 2 | 7 | 14 | [View in INDEX](./INDEX.md#range-801-900-23-problems) |
@@ -117,7 +117,7 @@ LeetCode-Historical-Solutions/
 | [`1701-1800/`](./1701-1800) | **17** | 9 | 8 | 0 | [View in INDEX](./INDEX.md#range-1701-1800-17-problems) |
 | [`1801-1900/`](./1801-1900) | **5** | 0 | 5 | 0 | [View in INDEX](./INDEX.md#range-1801-1900-5-problems) |
 | [`1901-2000/`](./1901-2000) | **14** | 4 | 10 | 0 | [View in INDEX](./INDEX.md#range-1901-2000-14-problems) |
-| [`2001-2100/`](./2001-2100) | **12** | 2 | 9 | 1 | [View in INDEX](./INDEX.md#range-2001-2100-12-problems) |
+| [`2001-2100/`](./2001-2100) | **13** | 2 | 9 | 2 | [View in INDEX](./INDEX.md#range-2001-2100-13-problems) |
 | [`2101-2200/`](./2101-2200) | **9** | 2 | 6 | 1 | [View in INDEX](./INDEX.md#range-2101-2200-9-problems) |
 | [`2201-2300/`](./2201-2300) | **14** | 5 | 7 | 2 | [View in INDEX](./INDEX.md#range-2201-2300-14-problems) |
 | [`2301-2400/`](./2301-2400) | **13** | 2 | 11 | 0 | [View in INDEX](./INDEX.md#range-2301-2400-13-problems) |

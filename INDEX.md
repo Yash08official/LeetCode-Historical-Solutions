@@ -1,6 +1,6 @@
 # 📚 LeetCode Solutions — Complete Problem & Topic Index
 
-Complete navigation index for all **893** solved LeetCode problems in this repository (**238** Easy · **491** Medium · **164** Hard), organized both **by Numeric Problem Range** and **by Verified Topic / Tag**.
+Complete navigation index for all **916** solved LeetCode problems in this repository (**252** Easy · **499** Medium · **165** Hard), organized both **by Numeric Problem Range** and **by Verified Topic / Tag**.
 
 ⬅️ **[Back to Root README](./README.md)**
 
@@ -21,7 +21,7 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | **[201-300](#range-201-300-65-problems)** | 65 | 21 | 32 | 12 | [`201-300/`](./201-300) |
 | **[301-400](#range-301-400-73-problems)** | 73 | 14 | 44 | 15 | [`301-400/`](./301-400) |
 | **[401-500](#range-401-500-82-problems)** | 82 | 21 | 45 | 16 | [`401-500/`](./401-500) |
-| **[501-600](#range-501-600-53-problems)** | 53 | 15 | 29 | 9 | [`501-600/`](./501-600) |
+| **[501-600](#range-501-600-75-problems)** | 75 | 29 | 37 | 9 | [`501-600/`](./501-600) |
 | **[601-700](#range-601-700-25-problems)** | 25 | 6 | 6 | 13 | [`601-700/`](./601-700) |
 | **[701-800](#range-701-800-32-problems)** | 32 | 3 | 8 | 21 | [`701-800/`](./701-800) |
 | **[801-900](#range-801-900-23-problems)** | 23 | 2 | 7 | 14 | [`801-900/`](./801-900) |
@@ -36,7 +36,7 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | **[1701-1800](#range-1701-1800-17-problems)** | 17 | 9 | 8 | 0 | [`1701-1800/`](./1701-1800) |
 | **[1801-1900](#range-1801-1900-5-problems)** | 5 | 0 | 5 | 0 | [`1801-1900/`](./1801-1900) |
 | **[1901-2000](#range-1901-2000-14-problems)** | 14 | 4 | 10 | 0 | [`1901-2000/`](./1901-2000) |
-| **[2001-2100](#range-2001-2100-12-problems)** | 12 | 2 | 9 | 1 | [`2001-2100/`](./2001-2100) |
+| **[2001-2100](#range-2001-2100-13-problems)** | 13 | 2 | 9 | 2 | [`2001-2100/`](./2001-2100) |
 | **[2101-2200](#range-2101-2200-9-problems)** | 9 | 2 | 6 | 1 | [`2101-2200/`](./2101-2200) |
 | **[2201-2300](#range-2201-2300-14-problems)** | 14 | 5 | 7 | 2 | [`2201-2300/`](./2201-2300) |
 | **[2301-2400](#range-2301-2400-13-problems)** | 13 | 2 | 11 | 0 | [`2301-2400/`](./2301-2400) |
@@ -500,7 +500,7 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | `0498` | [Diagonal Traverse](./401-500/0498%20Diagonal%20Traverse/README.md) | 🟡 Medium | `Array`, `Matrix`, `Simulation` | Java | [Open Folder](./401-500/0498%20Diagonal%20Traverse) |
 | `0500` | [Keyboard Row](./401-500/0500%20Keyboard%20Row/README.md) | 🟢 Easy | `Array`, `Hash Table`, `String` | Java | [Open Folder](./401-500/0500%20Keyboard%20Row) |
 
-### Range 501-600 (53 Problems)
+### Range 501-600 (75 Problems)
 
 | ID | Problem Title | Difficulty | Topics | Language | Folder |
 | :---: | :--- | :---: | :--- | :---: | :--- |
@@ -509,6 +509,7 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | `0503` | [Next Greater Element II](./501-600/0503%20Next%20Greater%20Element%20II/README.md) | 🟡 Medium | `Array`, `Stack`, `Monotonic Stack` | Java | [Open Folder](./501-600/0503%20Next%20Greater%20Element%20II) |
 | `0504` | [Base 7](./501-600/0504%20Base%207/README.md) | 🟢 Easy | `Math`, `String` | Java | [Open Folder](./501-600/0504%20Base%207) |
 | `0506` | [Relative Ranks](./501-600/0506%20Relative%20Ranks/README.md) | 🟢 Easy | `Array`, `Sorting`, `Heap (Priority Queue)` | Java | [Open Folder](./501-600/0506%20Relative%20Ranks) |
+| `0507` | [Perfect Number](./501-600/0507%20Perfect%20Number/README.md) | 🟢 Easy | `Math` | Java | [Open Folder](./501-600/0507%20Perfect%20Number) |
 | `0508` | [Most Frequent Subtree Sum](./501-600/0508%20Most%20Frequent%20Subtree%20Sum/README.md) | 🟡 Medium | `Hash Table`, `Tree`, `Depth-First Search`, `Binary Tree`, `DP on Trees` | Java | [Open Folder](./501-600/0508%20Most%20Frequent%20Subtree%20Sum) |
 | `0509` | [Fibonacci Number](./501-600/0509%20Fibonacci%20Number/README.md) | 🟢 Easy | `Math`, `Dynamic Programming`, `Recursion`, `Memoization` | Java | [Open Folder](./501-600/0509%20Fibonacci%20Number) |
 | `0511` | [Game Play Analysis I](./501-600/0511%20Game%20Play%20Analysis%20I/README.md) | 🟢 Easy | `Database` | SQL (MySQL) | [Open Folder](./501-600/0511%20Game%20Play%20Analysis%20I) |
@@ -546,16 +547,37 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | `0553` | [Optimal Division](./501-600/0553%20Optimal%20Division/README.md) | 🟡 Medium | `Array`, `Math`, `Dynamic Programming` | Java | [Open Folder](./501-600/0553%20Optimal%20Division) |
 | `0554` | [Brick Wall](./501-600/0554%20Brick%20Wall/README.md) | 🟡 Medium | `Array`, `Hash Table` | Java | [Open Folder](./501-600/0554%20Brick%20Wall) |
 | `0556` | [Next Greater Element III](./501-600/0556%20Next%20Greater%20Element%20III/README.md) | 🟡 Medium | `Math`, `Two Pointers`, `String` | Java | [Open Folder](./501-600/0556%20Next%20Greater%20Element%20III) |
+| `0557` | [Reverse Words in a String III](./501-600/0557%20Reverse%20Words%20in%20a%20String%20III/README.md) | 🟢 Easy | `Two Pointers`, `String` | Java | [Open Folder](./501-600/0557%20Reverse%20Words%20in%20a%20String%20III) |
+| `0558` | [Logical OR of Two Binary Grids Represented as Quad-Trees](./501-600/0558%20Logical%20OR%20of%20Two%20Binary%20Grids%20Represented%20as%20Quad-Trees/README.md) | 🟡 Medium | `Divide and Conquer`, `Tree` | Java | [Open Folder](./501-600/0558%20Logical%20OR%20of%20Two%20Binary%20Grids%20Represented%20as%20Quad-Trees) |
+| `0559` | [Maximum Depth of N-ary Tree](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree/README.md) | 🟢 Easy | `Tree`, `Depth-First Search`, `Breadth-First Search` | Java | [Open Folder](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree) |
+| `0560` | [Subarray Sum Equals K](./501-600/0560%20Subarray%20Sum%20Equals%20K/README.md) | 🟡 Medium | `Array`, `Hash Table`, `Prefix Sum` | Java | [Open Folder](./501-600/0560%20Subarray%20Sum%20Equals%20K) |
+| `0561` | [Array Partition](./501-600/0561%20Array%20Partition/README.md) | 🟢 Easy | `Array`, `Greedy`, `Sorting`, `Counting Sort` | Java | [Open Folder](./501-600/0561%20Array%20Partition) |
+| `0563` | [Binary Tree Tilt](./501-600/0563%20Binary%20Tree%20Tilt/README.md) | 🟢 Easy | `Tree`, `Depth-First Search`, `Binary Tree`, `DP on Trees` | Java | [Open Folder](./501-600/0563%20Binary%20Tree%20Tilt) |
 | `0564` | [Find the Closest Palindrome](./501-600/0564%20Find%20the%20Closest%20Palindrome/README.md) | 🔴 Hard | `Math`, `String` | Java | [Open Folder](./501-600/0564%20Find%20the%20Closest%20Palindrome) |
+| `0565` | [Array Nesting](./501-600/0565%20Array%20Nesting/README.md) | 🟡 Medium | `Array`, `Depth-First Search` | Java | [Open Folder](./501-600/0565%20Array%20Nesting) |
+| `0566` | [Reshape the Matrix](./501-600/0566%20Reshape%20the%20Matrix/README.md) | 🟢 Easy | `Array`, `Matrix`, `Simulation` | Java | [Open Folder](./501-600/0566%20Reshape%20the%20Matrix) |
 | `0567` | [Permutation in String](./501-600/0567%20Permutation%20in%20String/README.md) | 🟡 Medium | `Hash Table`, `Two Pointers`, `String`, `Sliding Window` | JavaScript | [Open Folder](./501-600/0567%20Permutation%20in%20String) |
 | `0570` | [Managers with at Least 5 Direct Reports](./501-600/0570%20Managers%20with%20at%20Least%205%20Direct%20Reports/README.md) | 🟡 Medium | `Database` | SQL (MySQL) | [Open Folder](./501-600/0570%20Managers%20with%20at%20Least%205%20Direct%20Reports) |
+| `0572` | [Subtree of Another Tree](./501-600/0572%20Subtree%20of%20Another%20Tree/README.md) | 🟢 Easy | `Tree`, `Depth-First Search`, `String Matching`, `Binary Tree`, `Hash Function` | Java | [Open Folder](./501-600/0572%20Subtree%20of%20Another%20Tree) |
+| `0575` | [Distribute Candies](./501-600/0575%20Distribute%20Candies/README.md) | 🟢 Easy | `Array`, `Hash Table` | Java | [Open Folder](./501-600/0575%20Distribute%20Candies) |
+| `0576` | [Out of Boundary Paths](./501-600/0576%20Out%20of%20Boundary%20Paths/README.md) | 🟡 Medium | `Dynamic Programming` | Java | [Open Folder](./501-600/0576%20Out%20of%20Boundary%20Paths) |
 | `0577` | [Employee Bonus](./501-600/0577%20Employee%20Bonus/README.md) | 🟢 Easy | `Database` | SQL (MySQL) | [Open Folder](./501-600/0577%20Employee%20Bonus) |
+| `0581` | [Shortest Unsorted Continuous Subarray](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) | 🟡 Medium | `Array`, `Two Pointers`, `Stack`, `Greedy`, `Sorting`, `Monotonic Stack` | Java | [Open Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
+| `0583` | [Delete Operation for Two Strings](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings/README.md) | 🟡 Medium | `String`, `Dynamic Programming`, `Longest Common Subsequence` | Java | [Open Folder](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings) |
 | `0584` | [Find Customer Referee](./501-600/0584%20Find%20Customer%20Referee/README.md) | 🟢 Easy | `Database` | SQL (MySQL) | [Open Folder](./501-600/0584%20Find%20Customer%20Referee) |
 | `0585` | [Investments in 2016](./501-600/0585%20Investments%20in%202016/README.md) | 🟡 Medium | `Database` | SQL (MySQL) | [Open Folder](./501-600/0585%20Investments%20in%202016) |
+| `0586` | [Customer Placing the Largest Number of Orders](./501-600/0586%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders/README.md) | 🟢 Easy | `Database` | SQL | [Open Folder](./501-600/0586%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders) |
 | `0587` | [Erect the Fence](./501-600/0587%20Erect%20the%20Fence/README.md) | 🔴 Hard | `Array`, `Math`, `Geometry`, `Convex Hull`, `Polygons` | Java | [Open Folder](./501-600/0587%20Erect%20the%20Fence) |
+| `0589` | [N-ary Tree Preorder Traversal](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal/README.md) | 🟢 Easy | `Stack`, `Tree`, `Depth-First Search` | Java | [Open Folder](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal) |
+| `0590` | [N-ary Tree Postorder Traversal](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal/README.md) | 🟢 Easy | `Stack`, `Tree`, `Depth-First Search` | Java | [Open Folder](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal) |
 | `0591` | [Tag Validator](./501-600/0591%20Tag%20Validator/README.md) | 🔴 Hard | `String`, `Stack` | Java | [Open Folder](./501-600/0591%20Tag%20Validator) |
+| `0592` | [Fraction Addition and Subtraction](./501-600/0592%20Fraction%20Addition%20and%20Subtraction/README.md) | 🟡 Medium | `Math`, `String`, `Simulation`, `Euclidean Algorithm`, `Greatest Common Divisor` | Java | [Open Folder](./501-600/0592%20Fraction%20Addition%20and%20Subtraction) |
+| `0593` | [Valid Square](./501-600/0593%20Valid%20Square/README.md) | 🟡 Medium | `Math`, `Geometry` | Java | [Open Folder](./501-600/0593%20Valid%20Square) |
+| `0594` | [Longest Harmonious Subsequence](./501-600/0594%20Longest%20Harmonious%20Subsequence/README.md) | 🟢 Easy | `Array`, `Hash Table`, `Sliding Window`, `Sorting`, `Counting` | Java | [Open Folder](./501-600/0594%20Longest%20Harmonious%20Subsequence) |
 | `0595` | [Big Countries](./501-600/0595%20Big%20Countries/README.md) | 🟢 Easy | `Database` | SQL (MySQL) | [Open Folder](./501-600/0595%20Big%20Countries) |
 | `0596` | [Classes With at Least 5 Students](./501-600/0596%20Classes%20With%20at%20Least%205%20Students/README.md) | 🟢 Easy | `Database` | SQL (MySQL) | [Open Folder](./501-600/0596%20Classes%20With%20at%20Least%205%20Students) |
+| `0598` | [Range Addition II](./501-600/0598%20Range%20Addition%20II/README.md) | 🟢 Easy | `Array`, `Math` | Java | [Open Folder](./501-600/0598%20Range%20Addition%20II) |
+| `0599` | [Minimum Index Sum of Two Lists](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists/README.md) | 🟢 Easy | `Array`, `Hash Table`, `String` | Java | [Open Folder](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists) |
 | `0600` | [Non-negative Integers without Consecutive Ones](./501-600/0600%20Non-negative%20Integers%20without%20Consecutive%20Ones/README.md) | 🔴 Hard | `Dynamic Programming` | Java | [Open Folder](./501-600/0600%20Non-negative%20Integers%20without%20Consecutive%20Ones) |
 
 ### Range 601-700 (25 Problems)
@@ -848,7 +870,7 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | `1978` | [Employees Whose Manager Left the Company](./1901-2000/1978%20Employees%20Whose%20Manager%20Left%20the%20Company/README.md) | 🟢 Easy | `Database` | SQL (MySQL) | [Open Folder](./1901-2000/1978%20Employees%20Whose%20Manager%20Left%20the%20Company) |
 | `1980` | [Find Unique Binary String](./1901-2000/1980%20Find%20Unique%20Binary%20String/README.md) | 🟡 Medium | `Array`, `Hash Table`, `String`, `Backtracking` | Java | [Open Folder](./1901-2000/1980%20Find%20Unique%20Binary%20String) |
 
-### Range 2001-2100 (12 Problems)
+### Range 2001-2100 (13 Problems)
 
 | ID | Problem Title | Difficulty | Topics | Language | Folder |
 | :---: | :--- | :---: | :--- | :---: | :--- |
@@ -862,6 +884,7 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 | `2064` | [Minimized Maximum of Products Distributed to Any Store](./2001-2100/2064%20Minimized%20Maximum%20of%20Products%20Distributed%20to%20Any%20Store/README.md) | 🟡 Medium | `Array`, `Binary Search`, `Greedy` | Java | [Open Folder](./2001-2100/2064%20Minimized%20Maximum%20of%20Products%20Distributed%20to%20Any%20Store) |
 | `2069` | [Walking Robot Simulation II](./2001-2100/2069%20Walking%20Robot%20Simulation%20II/README.md) | 🟡 Medium | `Design`, `Simulation` | Java | [Open Folder](./2001-2100/2069%20Walking%20Robot%20Simulation%20II) |
 | `2070` | [Most Beautiful Item for Each Query](./2001-2100/2070%20Most%20Beautiful%20Item%20for%20Each%20Query/README.md) | 🟡 Medium | `Array`, `Binary Search`, `Sorting` | Java | [Open Folder](./2001-2100/2070%20Most%20Beautiful%20Item%20for%20Each%20Query) |
+| `2076` | [Process Restricted Friend Requests](./2001-2100/2076%20Process%20Restricted%20Friend%20Requests/README.md) | 🔴 Hard | `Union-Find`, `Graph Theory` | Java | [Open Folder](./2001-2100/2076%20Process%20Restricted%20Friend%20Requests) |
 | `2095` | [Delete the Middle Node of a Linked List](./2001-2100/2095%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List/README.md) | 🟡 Medium | `Linked List`, `Two Pointers` | Java | [Open Folder](./2001-2100/2095%20Delete%20the%20Middle%20Node%20of%20a%20Linked%20List) |
 | `2097` | [Valid Arrangement of Pairs](./2001-2100/2097%20Valid%20Arrangement%20of%20Pairs/README.md) | 🔴 Hard | `Array`, `Depth-First Search`, `Graph Theory`, `Eulerian Circuit`, `Eulerian Path`, `Semi-Eulerian Graph` | Java | [Open Folder](./2001-2100/2097%20Valid%20Arrangement%20of%20Pairs) |
 
@@ -1170,9 +1193,9 @@ Complete navigation index for all **893** solved LeetCode problems in this repos
 
 Every topic entry below uses **verified official LeetCode `topicTags`**. Problems with multiple tags appear under each applicable topic.
 
-**Topics (A–Z):** [0-1 BFS (2)](#0-1-bfs-2) · [0-1 Knapsack (3)](#0-1-knapsack-3) · [A* Search (1)](#a-search-1) · [Algorithm X (3)](#algorithm-x-3) · [Array (421)](#array-421) · [Backtracking (44)](#backtracking-44) · [Bellman–Ford Algorithm (1)](#bellman-ford-algorithm-1) · [Bézout's Lemma (1)](#bézouts-lemma-1) · [Bidirectional Search (4)](#bidirectional-search-4) · [Binary Indexed Tree (8)](#binary-indexed-tree-8) · [Binary Lifting (2)](#binary-lifting-2) · [Binary Search (79)](#binary-search-79) · [Binary Search Tree (16)](#binary-search-tree-16) · [Binary Tree (64)](#binary-tree-64) · [Bit Manipulation (64)](#bit-manipulation-64) · [Bitmask (7)](#bitmask-7) · [Boyer–Moore Majority Vote Algorithm (2)](#boyer-moore-majority-vote-algorithm-2) · [Boyer–Moore String-Search Algorithm (2)](#boyer-moore-string-search-algorithm-2) · [Bracket Sequences (8)](#bracket-sequences-8) · [Brainteaser (5)](#brainteaser-5) · [Breadth-First Search (79)](#breadth-first-search-79) · [Brute-Force Search (1)](#brute-force-search-1) · [Bubble Sort (1)](#bubble-sort-1) · [Bucket Sort (4)](#bucket-sort-4) · [Combinatorics (4)](#combinatorics-4) · [Complete Knapsack (3)](#complete-knapsack-3) · [Convex Hull (1)](#convex-hull-1) · [Counting (28)](#counting-28) · [Counting Sort (1)](#counting-sort-1) · [Dancing Links (1)](#dancing-links-1) · [Data Stream (5)](#data-stream-5) · [Database (60)](#database-60) · [Depth-First Search (95)](#depth-first-search-95) · [Design (37)](#design-37) · [Dijkstra's Algorithm (3)](#dijkstras-algorithm-3) · [Directed Acyclic Graph (3)](#directed-acyclic-graph-3) · [Divide and Conquer (25)](#divide-and-conquer-25) · [Doubly-Linked List (4)](#doubly-linked-list-4) · [DP on Trees (6)](#dp-on-trees-6) · [Dynamic Programming (138)](#dynamic-programming-138) · [Enumeration (10)](#enumeration-10) · [Euclidean Algorithm (4)](#euclidean-algorithm-4) · [Euler's Theorem (1)](#eulers-theorem-1) · [Euler's Totient Function (1)](#eulers-totient-function-1) · [Eulerian Circuit (3)](#eulerian-circuit-3) · [Eulerian Path (2)](#eulerian-path-2) · [Extended Euclidean Algorithm (1)](#extended-euclidean-algorithm-1) · [Floyd's Cycle Finding Algorithm (5)](#floyds-cycle-finding-algorithm-5) · [Floyd–Warshall Algorithm (1)](#floyd-warshall-algorithm-1) · [Game Theory (4)](#game-theory-4) · [Geometry (6)](#geometry-6) · [Graph Theory (34)](#graph-theory-34) · [Greatest Common Divisor (4)](#greatest-common-divisor-4) · [Greedy (65)](#greedy-65) · [Hash Function (7)](#hash-function-7) · [Hash Table (160)](#hash-table-160) · [Heap (Priority Queue) (52)](#heap-priority-queue-52) · [Heuristic Search (2)](#heuristic-search-2) · [Impartial Game (1)](#impartial-game-1) · [Interactive (2)](#interactive-2) · [Iterator (3)](#iterator-3) · [Knapsack Problem (6)](#knapsack-problem-6) · [Knuth–Morris–Pratt Algorithm (3)](#knuth-morris-pratt-algorithm-3) · [Kosaraju's Algorithm (2)](#kosarajus-algorithm-2) · [Least Common Multiple (1)](#least-common-multiple-1) · [Linked List (42)](#linked-list-42) · [Longest Common Subsequence (2)](#longest-common-subsequence-2) · [Longest Increasing Subsequence (3)](#longest-increasing-subsequence-3) · [Lowest Common Ancestor (2)](#lowest-common-ancestor-2) · [Manacher (2)](#manacher-2) · [Math (128)](#math-128) · [Matrix (64)](#matrix-64) · [Memoization (13)](#memoization-13) · [Merge Sort (5)](#merge-sort-5) · [Minimax (3)](#minimax-3) · [Monotonic Queue (4)](#monotonic-queue-4) · [Monotonic Stack (19)](#monotonic-stack-19) · [Newton's Method (1)](#newtons-method-1) · [Nim Game (1)](#nim-game-1) · [Number Theory (8)](#number-theory-8) · [Ordered Set (19)](#ordered-set-19) · [Pigeonhole Principle (3)](#pigeonhole-principle-3) · [Polygons (1)](#polygons-1) · [Prefix Sum (41)](#prefix-sum-41) · [Primality Test (2)](#primality-test-2) · [Prime Number Sieve (2)](#prime-number-sieve-2) · [Probability and Statistics (1)](#probability-and-statistics-1) · [Queue (13)](#queue-13) · [Quickselect (3)](#quickselect-3) · [Quicksort (3)](#quicksort-3) · [Radix Sort (1)](#radix-sort-1) · [Randomized (11)](#randomized-11) · [Range Minimum/Maximum Query (2)](#range-minimummaximum-query-2) · [Recursion (27)](#recursion-27) · [Rejection Sampling (2)](#rejection-sampling-2) · [Reservoir Sampling (4)](#reservoir-sampling-4) · [Rolling Hash (5)](#rolling-hash-5) · [Segment Tree (16)](#segment-tree-16) · [Semi-Eulerian Graph (2)](#semi-eulerian-graph-2) · [Shell (4)](#shell-4) · [Shortest Path (7)](#shortest-path-7) · [Sieve Theory (2)](#sieve-theory-2) · [Simulation (43)](#simulation-43) · [Sliding Window (41)](#sliding-window-41) · [Sorting (87)](#sorting-87) · [Sqrt Decomposition (1)](#sqrt-decomposition-1) · [Stack (62)](#stack-62) · [String (208)](#string-208) · [String Matching (8)](#string-matching-8) · [Suffix Array (1)](#suffix-array-1) · [Sweep Line (3)](#sweep-line-3) · [Tarjan's SCC Algorithm (2)](#tarjans-scc-algorithm-2) · [Topological Sort (9)](#topological-sort-9) · [Tournament Sort (1)](#tournament-sort-1) · [Treap (4)](#treap-4) · [Tree (73)](#tree-73) · [Trie (19)](#trie-19) · [Two Pointers (82)](#two-pointers-82) · [Union-Find (21)](#union-find-21) · [Z Algorithm (4)](#z-algorithm-4) · [Zero-Sum Game (1)](#zero-sum-game-1)
+**Topics (A–Z):** [0-1 BFS (2)](#0-1-bfs-2) · [0-1 Knapsack (3)](#0-1-knapsack-3) · [A* Search (1)](#a-search-1) · [Algorithm X (3)](#algorithm-x-3) · [Array (430)](#array-430) · [Backtracking (44)](#backtracking-44) · [Bellman–Ford Algorithm (1)](#bellman-ford-algorithm-1) · [Bézout's Lemma (1)](#bézouts-lemma-1) · [Bidirectional Search (4)](#bidirectional-search-4) · [Binary Indexed Tree (8)](#binary-indexed-tree-8) · [Binary Lifting (2)](#binary-lifting-2) · [Binary Search (79)](#binary-search-79) · [Binary Search Tree (16)](#binary-search-tree-16) · [Binary Tree (66)](#binary-tree-66) · [Bit Manipulation (64)](#bit-manipulation-64) · [Bitmask (7)](#bitmask-7) · [Boyer–Moore Majority Vote Algorithm (2)](#boyer-moore-majority-vote-algorithm-2) · [Boyer–Moore String-Search Algorithm (2)](#boyer-moore-string-search-algorithm-2) · [Bracket Sequences (8)](#bracket-sequences-8) · [Brainteaser (5)](#brainteaser-5) · [Breadth-First Search (80)](#breadth-first-search-80) · [Brute-Force Search (1)](#brute-force-search-1) · [Bubble Sort (1)](#bubble-sort-1) · [Bucket Sort (4)](#bucket-sort-4) · [Combinatorics (4)](#combinatorics-4) · [Complete Knapsack (3)](#complete-knapsack-3) · [Convex Hull (1)](#convex-hull-1) · [Counting (29)](#counting-29) · [Counting Sort (2)](#counting-sort-2) · [Dancing Links (1)](#dancing-links-1) · [Data Stream (5)](#data-stream-5) · [Database (61)](#database-61) · [Depth-First Search (101)](#depth-first-search-101) · [Design (37)](#design-37) · [Dijkstra's Algorithm (3)](#dijkstras-algorithm-3) · [Directed Acyclic Graph (3)](#directed-acyclic-graph-3) · [Divide and Conquer (26)](#divide-and-conquer-26) · [Doubly-Linked List (4)](#doubly-linked-list-4) · [DP on Trees (7)](#dp-on-trees-7) · [Dynamic Programming (140)](#dynamic-programming-140) · [Enumeration (10)](#enumeration-10) · [Euclidean Algorithm (5)](#euclidean-algorithm-5) · [Euler's Theorem (1)](#eulers-theorem-1) · [Euler's Totient Function (1)](#eulers-totient-function-1) · [Eulerian Circuit (3)](#eulerian-circuit-3) · [Eulerian Path (2)](#eulerian-path-2) · [Extended Euclidean Algorithm (1)](#extended-euclidean-algorithm-1) · [Floyd's Cycle Finding Algorithm (5)](#floyds-cycle-finding-algorithm-5) · [Floyd–Warshall Algorithm (1)](#floyd-warshall-algorithm-1) · [Game Theory (4)](#game-theory-4) · [Geometry (7)](#geometry-7) · [Graph Theory (35)](#graph-theory-35) · [Greatest Common Divisor (5)](#greatest-common-divisor-5) · [Greedy (67)](#greedy-67) · [Hash Function (8)](#hash-function-8) · [Hash Table (164)](#hash-table-164) · [Heap (Priority Queue) (52)](#heap-priority-queue-52) · [Heuristic Search (2)](#heuristic-search-2) · [Impartial Game (1)](#impartial-game-1) · [Interactive (2)](#interactive-2) · [Iterator (3)](#iterator-3) · [Knapsack Problem (6)](#knapsack-problem-6) · [Knuth–Morris–Pratt Algorithm (3)](#knuth-morris-pratt-algorithm-3) · [Kosaraju's Algorithm (2)](#kosarajus-algorithm-2) · [Least Common Multiple (1)](#least-common-multiple-1) · [Linked List (42)](#linked-list-42) · [Longest Common Subsequence (3)](#longest-common-subsequence-3) · [Longest Increasing Subsequence (3)](#longest-increasing-subsequence-3) · [Lowest Common Ancestor (2)](#lowest-common-ancestor-2) · [Manacher (2)](#manacher-2) · [Math (132)](#math-132) · [Matrix (65)](#matrix-65) · [Memoization (13)](#memoization-13) · [Merge Sort (5)](#merge-sort-5) · [Minimax (3)](#minimax-3) · [Monotonic Queue (4)](#monotonic-queue-4) · [Monotonic Stack (20)](#monotonic-stack-20) · [Newton's Method (1)](#newtons-method-1) · [Nim Game (1)](#nim-game-1) · [Number Theory (8)](#number-theory-8) · [Ordered Set (19)](#ordered-set-19) · [Pigeonhole Principle (3)](#pigeonhole-principle-3) · [Polygons (1)](#polygons-1) · [Prefix Sum (42)](#prefix-sum-42) · [Primality Test (2)](#primality-test-2) · [Prime Number Sieve (2)](#prime-number-sieve-2) · [Probability and Statistics (1)](#probability-and-statistics-1) · [Queue (13)](#queue-13) · [Quickselect (3)](#quickselect-3) · [Quicksort (3)](#quicksort-3) · [Radix Sort (1)](#radix-sort-1) · [Randomized (11)](#randomized-11) · [Range Minimum/Maximum Query (2)](#range-minimummaximum-query-2) · [Recursion (27)](#recursion-27) · [Rejection Sampling (2)](#rejection-sampling-2) · [Reservoir Sampling (4)](#reservoir-sampling-4) · [Rolling Hash (5)](#rolling-hash-5) · [Segment Tree (16)](#segment-tree-16) · [Semi-Eulerian Graph (2)](#semi-eulerian-graph-2) · [Shell (4)](#shell-4) · [Shortest Path (7)](#shortest-path-7) · [Sieve Theory (2)](#sieve-theory-2) · [Simulation (45)](#simulation-45) · [Sliding Window (42)](#sliding-window-42) · [Sorting (90)](#sorting-90) · [Sqrt Decomposition (1)](#sqrt-decomposition-1) · [Stack (65)](#stack-65) · [String (212)](#string-212) · [String Matching (9)](#string-matching-9) · [Suffix Array (1)](#suffix-array-1) · [Sweep Line (3)](#sweep-line-3) · [Tarjan's SCC Algorithm (2)](#tarjans-scc-algorithm-2) · [Topological Sort (9)](#topological-sort-9) · [Tournament Sort (1)](#tournament-sort-1) · [Treap (4)](#treap-4) · [Tree (79)](#tree-79) · [Trie (19)](#trie-19) · [Two Pointers (84)](#two-pointers-84) · [Union-Find (22)](#union-find-22) · [Z Algorithm (4)](#z-algorithm-4) · [Zero-Sum Game (1)](#zero-sum-game-1)
 
-### Array (421)
+### Array (430)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -1374,7 +1397,16 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0546` | Remove Boxes | 🔴 Hard | Java | [README](./501-600/0546%20Remove%20Boxes/README.md) · [Folder](./501-600/0546%20Remove%20Boxes) |
 | `0553` | Optimal Division | 🟡 Medium | Java | [README](./501-600/0553%20Optimal%20Division/README.md) · [Folder](./501-600/0553%20Optimal%20Division) |
 | `0554` | Brick Wall | 🟡 Medium | Java | [README](./501-600/0554%20Brick%20Wall/README.md) · [Folder](./501-600/0554%20Brick%20Wall) |
+| `0560` | Subarray Sum Equals K | 🟡 Medium | Java | [README](./501-600/0560%20Subarray%20Sum%20Equals%20K/README.md) · [Folder](./501-600/0560%20Subarray%20Sum%20Equals%20K) |
+| `0561` | Array Partition | 🟢 Easy | Java | [README](./501-600/0561%20Array%20Partition/README.md) · [Folder](./501-600/0561%20Array%20Partition) |
+| `0565` | Array Nesting | 🟡 Medium | Java | [README](./501-600/0565%20Array%20Nesting/README.md) · [Folder](./501-600/0565%20Array%20Nesting) |
+| `0566` | Reshape the Matrix | 🟢 Easy | Java | [README](./501-600/0566%20Reshape%20the%20Matrix/README.md) · [Folder](./501-600/0566%20Reshape%20the%20Matrix) |
+| `0575` | Distribute Candies | 🟢 Easy | Java | [README](./501-600/0575%20Distribute%20Candies/README.md) · [Folder](./501-600/0575%20Distribute%20Candies) |
+| `0581` | Shortest Unsorted Continuous Subarray | 🟡 Medium | Java | [README](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) · [Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
 | `0587` | Erect the Fence | 🔴 Hard | Java | [README](./501-600/0587%20Erect%20the%20Fence/README.md) · [Folder](./501-600/0587%20Erect%20the%20Fence) |
+| `0594` | Longest Harmonious Subsequence | 🟢 Easy | Java | [README](./501-600/0594%20Longest%20Harmonious%20Subsequence/README.md) · [Folder](./501-600/0594%20Longest%20Harmonious%20Subsequence) |
+| `0598` | Range Addition II | 🟢 Easy | Java | [README](./501-600/0598%20Range%20Addition%20II/README.md) · [Folder](./501-600/0598%20Range%20Addition%20II) |
+| `0599` | Minimum Index Sum of Two Lists | 🟢 Easy | Java | [README](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists/README.md) · [Folder](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists) |
 | `0605` | Can Place Flowers | 🟢 Easy | JavaScript | [README](./601-700/0605%20Can%20Place%20Flowers/README.md) · [Folder](./601-700/0605%20Can%20Place%20Flowers) |
 | `0630` | Course Schedule III | 🔴 Hard | Java | [README](./601-700/0630%20Course%20Schedule%20III/README.md) · [Folder](./601-700/0630%20Course%20Schedule%20III) |
 | `0632` | Smallest Range Covering Elements from K Lists | 🔴 Hard | Java | [README](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists/README.md) · [Folder](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists) |
@@ -1603,12 +1635,12 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | :---: | :--- | :---: | :--- | :--- |
 | `0365` | Water and Jug Problem | 🟡 Medium | Java | [README](./301-400/0365%20Water%20and%20Jug%20Problem/README.md) · [Folder](./301-400/0365%20Water%20and%20Jug%20Problem) |
 
-### Counting Sort (1)
+### Counting Sort (2)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
 | `0274` | H-Index | 🟡 Medium | Java | [README](./201-300/0274%20H-Index/README.md) · [Folder](./201-300/0274%20H-Index) |
-
+| `0561` | Array Partition | 🟢 Easy | Java | [README](./501-600/0561%20Array%20Partition/README.md) · [Folder](./501-600/0561%20Array%20Partition) |
 ### Euler's Theorem (1)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
@@ -1681,7 +1713,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | :---: | :--- | :---: | :--- | :--- |
 | `0307` | Range Sum Query - Mutable | 🟡 Medium | Java | [README](./301-400/0307%20Range%20Sum%20Query%20-%20Mutable/README.md) · [Folder](./301-400/0307%20Range%20Sum%20Query%20-%20Mutable) |
 
-### String (208)
+### String (212)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -1799,9 +1831,13 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0541` | Reverse String II | 🟢 Easy | Java | [README](./501-600/0541%20Reverse%20String%20II/README.md) · [Folder](./501-600/0541%20Reverse%20String%20II) |
 | `0551` | Student Attendance Record I | 🟢 Easy | Java | [README](./501-600/0551%20Student%20Attendance%20Record%20I/README.md) · [Folder](./501-600/0551%20Student%20Attendance%20Record%20I) |
 | `0556` | Next Greater Element III | 🟡 Medium | Java | [README](./501-600/0556%20Next%20Greater%20Element%20III/README.md) · [Folder](./501-600/0556%20Next%20Greater%20Element%20III) |
+| `0557` | Reverse Words in a String III | 🟢 Easy | Java | [README](./501-600/0557%20Reverse%20Words%20in%20a%20String%20III/README.md) · [Folder](./501-600/0557%20Reverse%20Words%20in%20a%20String%20III) |
 | `0564` | Find the Closest Palindrome | 🔴 Hard | Java | [README](./501-600/0564%20Find%20the%20Closest%20Palindrome/README.md) · [Folder](./501-600/0564%20Find%20the%20Closest%20Palindrome) |
 | `0567` | Permutation in String | 🟡 Medium | JavaScript | [README](./501-600/0567%20Permutation%20in%20String/README.md) · [Folder](./501-600/0567%20Permutation%20in%20String) |
+| `0583` | Delete Operation for Two Strings | 🟡 Medium | Java | [README](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings/README.md) · [Folder](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings) |
 | `0591` | Tag Validator | 🔴 Hard | Java | [README](./501-600/0591%20Tag%20Validator/README.md) · [Folder](./501-600/0591%20Tag%20Validator) |
+| `0592` | Fraction Addition and Subtraction | 🟡 Medium | Java | [README](./501-600/0592%20Fraction%20Addition%20and%20Subtraction/README.md) · [Folder](./501-600/0592%20Fraction%20Addition%20and%20Subtraction) |
+| `0599` | Minimum Index Sum of Two Lists | 🟢 Easy | Java | [README](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists/README.md) · [Folder](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists) |
 | `0639` | Decode Ways II | 🔴 Hard | Java | [README](./601-700/0639%20Decode%20Ways%20II/README.md) · [Folder](./601-700/0639%20Decode%20Ways%20II) |
 | `0649` | Dota2 Senate | 🟡 Medium | Java | [README](./601-700/0649%20Dota2%20Senate/README.md) · [Folder](./601-700/0649%20Dota2%20Senate) |
 | `0664` | Strange Printer | 🔴 Hard | Java | [README](./601-700/0664%20Strange%20Printer/README.md) · [Folder](./601-700/0664%20Strange%20Printer) |
@@ -1893,7 +1929,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3503` | Longest Palindrome After Substring Concatenation I | 🟡 Medium | Java | [README](./3501-3600/3503%20Longest%20Palindrome%20After%20Substring%20Concatenation%20I/README.md) · [Folder](./3501-3600/3503%20Longest%20Palindrome%20After%20Substring%20Concatenation%20I) |
 | `3841` | Palindromic Path Queries in a Tree | 🔴 Hard | C++ | [README](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree/README.md) · [Folder](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree) |
 | `3970` | Shortest Path With At Most K Consecutive Identical Characters | 🟡 Medium | Java | [README](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/README.md) · [Folder](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters) |
-### Dynamic Programming (138)
+### Dynamic Programming (140)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -1982,6 +2018,8 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0546` | Remove Boxes | 🔴 Hard | Java | [README](./501-600/0546%20Remove%20Boxes/README.md) · [Folder](./501-600/0546%20Remove%20Boxes) |
 | `0552` | Student Attendance Record II | 🔴 Hard | Java | [README](./501-600/0552%20Student%20Attendance%20Record%20II/README.md) · [Folder](./501-600/0552%20Student%20Attendance%20Record%20II) |
 | `0553` | Optimal Division | 🟡 Medium | Java | [README](./501-600/0553%20Optimal%20Division/README.md) · [Folder](./501-600/0553%20Optimal%20Division) |
+| `0576` | Out of Boundary Paths | 🟡 Medium | Java | [README](./501-600/0576%20Out%20of%20Boundary%20Paths/README.md) · [Folder](./501-600/0576%20Out%20of%20Boundary%20Paths) |
+| `0583` | Delete Operation for Two Strings | 🟡 Medium | Java | [README](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings/README.md) · [Folder](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings) |
 | `0600` | Non-negative Integers without Consecutive Ones | 🔴 Hard | Java | [README](./501-600/0600%20Non-negative%20Integers%20without%20Consecutive%20Ones/README.md) · [Folder](./501-600/0600%20Non-negative%20Integers%20without%20Consecutive%20Ones) |
 | `0629` | K Inverse Pairs Array | 🔴 Hard | Java | [README](./601-700/0629%20K%20Inverse%20Pairs%20Array/README.md) · [Folder](./601-700/0629%20K%20Inverse%20Pairs%20Array) |
 | `0639` | Decode Ways II | 🔴 Hard | Java | [README](./601-700/0639%20Decode%20Ways%20II/README.md) · [Folder](./601-700/0639%20Decode%20Ways%20II) |
@@ -2035,7 +2073,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3693` | Climbing Stairs II | 🟡 Medium | Java | [README](./3601-3700/3693%20Climbing%20Stairs%20II/README.md) · [Folder](./3601-3700/3693%20Climbing%20Stairs%20II) |
 | `3882` | Minimum XOR Path in a Grid | 🟡 Medium | Java | [README](./3801-3900/3882%20Minimum%20XOR%20Path%20in%20a%20Grid/README.md) · [Folder](./3801-3900/3882%20Minimum%20XOR%20Path%20in%20a%20Grid) |
 | `3946` | Maximum Number of Items From Sale I | 🟡 Medium | Java | [README](./3901-4000/3946%20Maximum%20Number%20of%20Items%20From%20Sale%20I/README.md) · [Folder](./3901-4000/3946%20Maximum%20Number%20of%20Items%20From%20Sale%20I) |
-### Hash Table (160)
+### Hash Table (164)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2119,7 +2157,11 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0532` | K-diff Pairs in an Array | 🟡 Medium | Java | [README](./501-600/0532%20K-diff%20Pairs%20in%20an%20Array/README.md) · [Folder](./501-600/0532%20K-diff%20Pairs%20in%20an%20Array) |
 | `0535` | Encode and Decode TinyURL | 🟡 Medium | Java | [README](./501-600/0535%20Encode%20and%20Decode%20TinyURL/README.md) · [Folder](./501-600/0535%20Encode%20and%20Decode%20TinyURL) |
 | `0554` | Brick Wall | 🟡 Medium | Java | [README](./501-600/0554%20Brick%20Wall/README.md) · [Folder](./501-600/0554%20Brick%20Wall) |
+| `0560` | Subarray Sum Equals K | 🟡 Medium | Java | [README](./501-600/0560%20Subarray%20Sum%20Equals%20K/README.md) · [Folder](./501-600/0560%20Subarray%20Sum%20Equals%20K) |
 | `0567` | Permutation in String | 🟡 Medium | JavaScript | [README](./501-600/0567%20Permutation%20in%20String/README.md) · [Folder](./501-600/0567%20Permutation%20in%20String) |
+| `0575` | Distribute Candies | 🟢 Easy | Java | [README](./501-600/0575%20Distribute%20Candies/README.md) · [Folder](./501-600/0575%20Distribute%20Candies) |
+| `0594` | Longest Harmonious Subsequence | 🟢 Easy | Java | [README](./501-600/0594%20Longest%20Harmonious%20Subsequence/README.md) · [Folder](./501-600/0594%20Longest%20Harmonious%20Subsequence) |
+| `0599` | Minimum Index Sum of Two Lists | 🟢 Easy | Java | [README](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists/README.md) · [Folder](./501-600/0599%20Minimum%20Index%20Sum%20of%20Two%20Lists) |
 | `0632` | Smallest Range Covering Elements from K Lists | 🔴 Hard | Java | [README](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists/README.md) · [Folder](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists) |
 | `0691` | Stickers to Spell Word | 🔴 Hard | Java | [README](./601-700/0691%20Stickers%20to%20Spell%20Word/README.md) · [Folder](./601-700/0691%20Stickers%20to%20Spell%20Word) |
 | `0710` | Random Pick with Blacklist | 🔴 Hard | Java | [README](./701-800/0710%20Random%20Pick%20with%20Blacklist/README.md) · [Folder](./701-800/0710%20Random%20Pick%20with%20Blacklist) |
@@ -2199,7 +2241,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3505` | Minimum Operations to Make Elements Within K Subarrays Equal | 🔴 Hard | Java | [README](./3501-3600/3505%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/README.md) · [Folder](./3501-3600/3505%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal) |
 | `3789` | Minimum Cost to Acquire Required Items | 🟡 Medium | Java | [README](./3701-3800/3789%20Minimum%20Cost%20to%20Acquire%20Required%20Items/README.md) · [Folder](./3701-3800/3789%20Minimum%20Cost%20to%20Acquire%20Required%20Items) |
 | `3934` | Smallest Unique Subarray | 🔴 Hard | Python 3 | [README](./3901-4000/3934%20Smallest%20Unique%20Subarray/README.md) · [Folder](./3901-4000/3934%20Smallest%20Unique%20Subarray) |
-### Math (128)
+### Math (132)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2285,6 +2327,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0492` | Construct the Rectangle | 🟢 Easy | Java | [README](./401-500/0492%20Construct%20the%20Rectangle/README.md) · [Folder](./401-500/0492%20Construct%20the%20Rectangle) |
 | `0497` | Random Point in Non-overlapping Rectangles | 🟡 Medium | Java | [README](./401-500/0497%20Random%20Point%20in%20Non-overlapping%20Rectangles/README.md) · [Folder](./401-500/0497%20Random%20Point%20in%20Non-overlapping%20Rectangles) |
 | `0504` | Base 7 | 🟢 Easy | Java | [README](./501-600/0504%20Base%207/README.md) · [Folder](./501-600/0504%20Base%207) |
+| `0507` | Perfect Number | 🟢 Easy | Java | [README](./501-600/0507%20Perfect%20Number/README.md) · [Folder](./501-600/0507%20Perfect%20Number) |
 | `0509` | Fibonacci Number | 🟢 Easy | Java | [README](./501-600/0509%20Fibonacci%20Number/README.md) · [Folder](./501-600/0509%20Fibonacci%20Number) |
 | `0519` | Random Flip Matrix | 🟡 Medium | Java | [README](./501-600/0519%20Random%20Flip%20Matrix/README.md) · [Folder](./501-600/0519%20Random%20Flip%20Matrix) |
 | `0523` | Continuous Subarray Sum | 🟡 Medium | Java | [README](./501-600/0523%20Continuous%20Subarray%20Sum/README.md) · [Folder](./501-600/0523%20Continuous%20Subarray%20Sum) |
@@ -2295,6 +2338,9 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0556` | Next Greater Element III | 🟡 Medium | Java | [README](./501-600/0556%20Next%20Greater%20Element%20III/README.md) · [Folder](./501-600/0556%20Next%20Greater%20Element%20III) |
 | `0564` | Find the Closest Palindrome | 🔴 Hard | Java | [README](./501-600/0564%20Find%20the%20Closest%20Palindrome/README.md) · [Folder](./501-600/0564%20Find%20the%20Closest%20Palindrome) |
 | `0587` | Erect the Fence | 🔴 Hard | Java | [README](./501-600/0587%20Erect%20the%20Fence/README.md) · [Folder](./501-600/0587%20Erect%20the%20Fence) |
+| `0592` | Fraction Addition and Subtraction | 🟡 Medium | Java | [README](./501-600/0592%20Fraction%20Addition%20and%20Subtraction/README.md) · [Folder](./501-600/0592%20Fraction%20Addition%20and%20Subtraction) |
+| `0593` | Valid Square | 🟡 Medium | Java | [README](./501-600/0593%20Valid%20Square/README.md) · [Folder](./501-600/0593%20Valid%20Square) |
+| `0598` | Range Addition II | 🟢 Easy | Java | [README](./501-600/0598%20Range%20Addition%20II/README.md) · [Folder](./501-600/0598%20Range%20Addition%20II) |
 | `0668` | Kth Smallest Number in Multiplication Table | 🔴 Hard | Java | [README](./601-700/0668%20Kth%20Smallest%20Number%20in%20Multiplication%20Table/README.md) · [Folder](./601-700/0668%20Kth%20Smallest%20Number%20in%20Multiplication%20Table) |
 | `0670` | Maximum Swap | 🟡 Medium | Java | [README](./601-700/0670%20Maximum%20Swap/README.md) · [Folder](./601-700/0670%20Maximum%20Swap) |
 | `0679` | 24 Game | 🔴 Hard | Java | [README](./601-700/0679%2024%20Game/README.md) · [Folder](./601-700/0679%2024%20Game) |
@@ -2331,7 +2377,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3736` | Minimum Moves to Equal Array Elements III | 🟢 Easy | Java | [README](./3701-3800/3736%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/README.md) · [Folder](./3701-3800/3736%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III) |
 | `4000` | Largest Integer With Given Digit Sum | 🟢 Easy | Java | [README](./3901-4000/4000%20Largest%20Integer%20With%20Given%20Digit%20Sum/README.md) · [Folder](./3901-4000/4000%20Largest%20Integer%20With%20Given%20Digit%20Sum) |
 | `4002` | Count Valid Sequences | 🟡 Medium | Java | [README](./4001-4100/4002%20Count%20Valid%20Sequences/README.md) · [Folder](./4001-4100/4002%20Count%20Valid%20Sequences) |
-### Depth-First Search (95)
+### Depth-First Search (101)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2394,6 +2440,12 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0538` | Convert BST to Greater Tree | 🟡 Medium | Java | [README](./501-600/0538%20Convert%20BST%20to%20Greater%20Tree/README.md) · [Folder](./501-600/0538%20Convert%20BST%20to%20Greater%20Tree) |
 | `0543` | Diameter of Binary Tree | 🟢 Easy | Java | [README](./501-600/0543%20Diameter%20of%20Binary%20Tree/README.md) · [Folder](./501-600/0543%20Diameter%20of%20Binary%20Tree) |
 | `0547` | Number of Provinces | 🟡 Medium | Java | [README](./501-600/0547%20Number%20of%20Provinces/README.md) · [Folder](./501-600/0547%20Number%20of%20Provinces) |
+| `0559` | Maximum Depth of N-ary Tree | 🟢 Easy | Java | [README](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree/README.md) · [Folder](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree) |
+| `0563` | Binary Tree Tilt | 🟢 Easy | Java | [README](./501-600/0563%20Binary%20Tree%20Tilt/README.md) · [Folder](./501-600/0563%20Binary%20Tree%20Tilt) |
+| `0565` | Array Nesting | 🟡 Medium | Java | [README](./501-600/0565%20Array%20Nesting/README.md) · [Folder](./501-600/0565%20Array%20Nesting) |
+| `0572` | Subtree of Another Tree | 🟢 Easy | Java | [README](./501-600/0572%20Subtree%20of%20Another%20Tree/README.md) · [Folder](./501-600/0572%20Subtree%20of%20Another%20Tree) |
+| `0589` | N-ary Tree Preorder Traversal | 🟢 Easy | Java | [README](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal/README.md) · [Folder](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal) |
+| `0590` | N-ary Tree Postorder Traversal | 🟢 Easy | Java | [README](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal/README.md) · [Folder](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal) |
 | `0684` | Redundant Connection | 🟡 Medium | JavaScript | [README](./601-700/0684%20Redundant%20Connection/README.md) · [Folder](./601-700/0684%20Redundant%20Connection) |
 | `0685` | Redundant Connection II | 🔴 Hard | Java | [README](./601-700/0685%20Redundant%20Connection%20II/README.md) · [Folder](./601-700/0685%20Redundant%20Connection%20II) |
 | `0749` | Contain Virus | 🔴 Hard | Java | [README](./701-800/0749%20Contain%20Virus/README.md) · [Folder](./701-800/0749%20Contain%20Virus) |
@@ -2436,7 +2488,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | :---: | :--- | :---: | :--- | :--- |
 | `3934` | Smallest Unique Subarray | 🔴 Hard | Python 3 | [README](./3901-4000/3934%20Smallest%20Unique%20Subarray/README.md) · [Folder](./3901-4000/3934%20Smallest%20Unique%20Subarray) |
 
-### Two Pointers (82)
+### Two Pointers (84)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2489,7 +2541,9 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0532` | K-diff Pairs in an Array | 🟡 Medium | Java | [README](./501-600/0532%20K-diff%20Pairs%20in%20an%20Array/README.md) · [Folder](./501-600/0532%20K-diff%20Pairs%20in%20an%20Array) |
 | `0541` | Reverse String II | 🟢 Easy | Java | [README](./501-600/0541%20Reverse%20String%20II/README.md) · [Folder](./501-600/0541%20Reverse%20String%20II) |
 | `0556` | Next Greater Element III | 🟡 Medium | Java | [README](./501-600/0556%20Next%20Greater%20Element%20III/README.md) · [Folder](./501-600/0556%20Next%20Greater%20Element%20III) |
+| `0557` | Reverse Words in a String III | 🟢 Easy | Java | [README](./501-600/0557%20Reverse%20Words%20in%20a%20String%20III/README.md) · [Folder](./501-600/0557%20Reverse%20Words%20in%20a%20String%20III) |
 | `0567` | Permutation in String | 🟡 Medium | JavaScript | [README](./501-600/0567%20Permutation%20in%20String/README.md) · [Folder](./501-600/0567%20Permutation%20in%20String) |
+| `0581` | Shortest Unsorted Continuous Subarray | 🟡 Medium | Java | [README](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) · [Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
 | `0719` | Find K-th Smallest Pair Distance | 🔴 Hard | Java | [README](./701-800/0719%20Find%20K-th%20Smallest%20Pair%20Distance/README.md) · [Folder](./701-800/0719%20Find%20K-th%20Smallest%20Pair%20Distance) |
 | `0925` | Long Pressed Name | 🟢 Easy | JavaScript | [README](./901-1000/0925%20Long%20Pressed%20Name/README.md) · [Folder](./901-1000/0925%20Long%20Pressed%20Name) |
 | `0962` | Maximum Width Ramp | 🟡 Medium | Java | [README](./901-1000/0962%20Maximum%20Width%20Ramp/README.md) · [Folder](./901-1000/0962%20Maximum%20Width%20Ramp) |
@@ -2522,7 +2576,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3403` | Find the Lexicographically Largest String From the Box I | 🟡 Medium | Java | [README](./3401-3500/3403%20Find%20the%20Lexicographically%20Largest%20String%20From%20the%20Box%20I/README.md) · [Folder](./3401-3500/3403%20Find%20the%20Lexicographically%20Largest%20String%20From%20the%20Box%20I) |
 | `3503` | Longest Palindrome After Substring Concatenation I | 🟡 Medium | Java | [README](./3501-3600/3503%20Longest%20Palindrome%20After%20Substring%20Concatenation%20I/README.md) · [Folder](./3501-3600/3503%20Longest%20Palindrome%20After%20Substring%20Concatenation%20I) |
 | `4001` | Aggregate Two Time Series | 🟡 Medium | Java | [README](./4001-4100/4001%20Aggregate%20Two%20Time%20Series/README.md) · [Folder](./4001-4100/4001%20Aggregate%20Two%20Time%20Series) |
-### Breadth-First Search (79)
+### Breadth-First Search (80)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2568,6 +2622,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0530` | Minimum Absolute Difference in BST | 🟢 Easy | Java | [README](./501-600/0530%20Minimum%20Absolute%20Difference%20in%20BST/README.md) · [Folder](./501-600/0530%20Minimum%20Absolute%20Difference%20in%20BST) |
 | `0542` | 01 Matrix | 🟡 Medium | Java | [README](./501-600/0542%2001%20Matrix/README.md) · [Folder](./501-600/0542%2001%20Matrix) |
 | `0547` | Number of Provinces | 🟡 Medium | Java | [README](./501-600/0547%20Number%20of%20Provinces/README.md) · [Folder](./501-600/0547%20Number%20of%20Provinces) |
+| `0559` | Maximum Depth of N-ary Tree | 🟢 Easy | Java | [README](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree/README.md) · [Folder](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree) |
 | `0675` | Cut Off Trees for Golf Event | 🔴 Hard | Java | [README](./601-700/0675%20Cut%20Off%20Trees%20for%20Golf%20Event/README.md) · [Folder](./601-700/0675%20Cut%20Off%20Trees%20for%20Golf%20Event) |
 | `0684` | Redundant Connection | 🟡 Medium | JavaScript | [README](./601-700/0684%20Redundant%20Connection/README.md) · [Folder](./601-700/0684%20Redundant%20Connection) |
 | `0685` | Redundant Connection II | 🔴 Hard | Java | [README](./601-700/0685%20Redundant%20Connection%20II/README.md) · [Folder](./601-700/0685%20Redundant%20Connection%20II) |
@@ -2605,7 +2660,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3243` | Shortest Distance After Road Addition Queries I | 🟡 Medium | Java | [README](./3201-3300/3243%20Shortest%20Distance%20After%20Road%20Addition%20Queries%20I/README.md) · [Folder](./3201-3300/3243%20Shortest%20Distance%20After%20Road%20Addition%20Queries%20I) |
 | `3376` | Minimum Time to Break Locks I | 🟡 Medium | Java | [README](./3301-3400/3376%20Minimum%20Time%20to%20Break%20Locks%20I/README.md) · [Folder](./3301-3400/3376%20Minimum%20Time%20to%20Break%20Locks%20I) |
 | `3619` | Count Islands With Total Value Divisible by K | 🟡 Medium | Java | [README](./3601-3700/3619%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K/README.md) · [Folder](./3601-3700/3619%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K) |
-### Sorting (87)
+### Sorting (90)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2657,6 +2712,9 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0524` | Longest Word in Dictionary through Deleting | 🟡 Medium | Java | [README](./501-600/0524%20Longest%20Word%20in%20Dictionary%20through%20Deleting/README.md) · [Folder](./501-600/0524%20Longest%20Word%20in%20Dictionary%20through%20Deleting) |
 | `0532` | K-diff Pairs in an Array | 🟡 Medium | Java | [README](./501-600/0532%20K-diff%20Pairs%20in%20an%20Array/README.md) · [Folder](./501-600/0532%20K-diff%20Pairs%20in%20an%20Array) |
 | `0539` | Minimum Time Difference | 🟡 Medium | JavaScript | [README](./501-600/0539%20Minimum%20Time%20Difference/README.md) · [Folder](./501-600/0539%20Minimum%20Time%20Difference) |
+| `0561` | Array Partition | 🟢 Easy | Java | [README](./501-600/0561%20Array%20Partition/README.md) · [Folder](./501-600/0561%20Array%20Partition) |
+| `0581` | Shortest Unsorted Continuous Subarray | 🟡 Medium | Java | [README](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) · [Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
+| `0594` | Longest Harmonious Subsequence | 🟢 Easy | Java | [README](./501-600/0594%20Longest%20Harmonious%20Subsequence/README.md) · [Folder](./501-600/0594%20Longest%20Harmonious%20Subsequence) |
 | `0630` | Course Schedule III | 🔴 Hard | Java | [README](./601-700/0630%20Course%20Schedule%20III/README.md) · [Folder](./601-700/0630%20Course%20Schedule%20III) |
 | `0632` | Smallest Range Covering Elements from K Lists | 🔴 Hard | Java | [README](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists/README.md) · [Folder](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists) |
 | `0710` | Random Pick with Blacklist | 🔴 Hard | Java | [README](./701-800/0710%20Random%20Pick%20with%20Blacklist/README.md) · [Folder](./701-800/0710%20Random%20Pick%20with%20Blacklist) |
@@ -2779,7 +2837,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3356` | Zero Array Transformation II | 🟡 Medium | Java | [README](./3301-3400/3356%20Zero%20Array%20Transformation%20II/README.md) · [Folder](./3301-3400/3356%20Zero%20Array%20Transformation%20II) |
 | `3501` | Maximize Active Section with Trade II | 🔴 Hard | Java | [README](./3501-3600/3501%20Maximize%20Active%20Section%20with%20Trade%20II/README.md) · [Folder](./3501-3600/3501%20Maximize%20Active%20Section%20with%20Trade%20II) |
 | `3934` | Smallest Unique Subarray | 🔴 Hard | Python 3 | [README](./3901-4000/3934%20Smallest%20Unique%20Subarray/README.md) · [Folder](./3901-4000/3934%20Smallest%20Unique%20Subarray) |
-### Database (60)
+### Database (61)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2802,6 +2860,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0577` | Employee Bonus | 🟢 Easy | SQL (MySQL) | [README](./501-600/0577%20Employee%20Bonus/README.md) · [Folder](./501-600/0577%20Employee%20Bonus) |
 | `0584` | Find Customer Referee | 🟢 Easy | SQL (MySQL) | [README](./501-600/0584%20Find%20Customer%20Referee/README.md) · [Folder](./501-600/0584%20Find%20Customer%20Referee) |
 | `0585` | Investments in 2016 | 🟡 Medium | SQL (MySQL) | [README](./501-600/0585%20Investments%20in%202016/README.md) · [Folder](./501-600/0585%20Investments%20in%202016) |
+| `0586` | Customer Placing the Largest Number of Orders | 🟢 Easy | SQL | [README](./501-600/0586%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders/README.md) · [Folder](./501-600/0586%20Customer%20Placing%20the%20Largest%20Number%20of%20Orders) |
 | `0595` | Big Countries | 🟢 Easy | SQL (MySQL) | [README](./501-600/0595%20Big%20Countries/README.md) · [Folder](./501-600/0595%20Big%20Countries) |
 | `0596` | Classes With at Least 5 Students | 🟢 Easy | SQL (MySQL) | [README](./501-600/0596%20Classes%20With%20at%20Least%205%20Students/README.md) · [Folder](./501-600/0596%20Classes%20With%20at%20Least%205%20Students) |
 | `0601` | Human Traffic of Stadium | 🔴 Hard | SQL (MySQL) | [README](./601-700/0601%20Human%20Traffic%20of%20Stadium/README.md) · [Folder](./601-700/0601%20Human%20Traffic%20of%20Stadium) |
@@ -2843,7 +2902,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `1934` | Confirmation Rate | 🟡 Medium | SQL (MySQL) | [README](./1901-2000/1934%20Confirmation%20Rate/README.md) · [Folder](./1901-2000/1934%20Confirmation%20Rate) |
 | `1978` | Employees Whose Manager Left the Company | 🟢 Easy | SQL (MySQL) | [README](./1901-2000/1978%20Employees%20Whose%20Manager%20Left%20the%20Company/README.md) · [Folder](./1901-2000/1978%20Employees%20Whose%20Manager%20Left%20the%20Company) |
 | `2356` | Number of Unique Subjects Taught by Each Teacher | 🟢 Easy | SQL (MySQL) | [README](./2301-2400/2356%20Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher/README.md) · [Folder](./2301-2400/2356%20Number%20of%20Unique%20Subjects%20Taught%20by%20Each%20Teacher) |
-### Tree (73)
+### Tree (79)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2898,6 +2957,12 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0530` | Minimum Absolute Difference in BST | 🟢 Easy | Java | [README](./501-600/0530%20Minimum%20Absolute%20Difference%20in%20BST/README.md) · [Folder](./501-600/0530%20Minimum%20Absolute%20Difference%20in%20BST) |
 | `0538` | Convert BST to Greater Tree | 🟡 Medium | Java | [README](./501-600/0538%20Convert%20BST%20to%20Greater%20Tree/README.md) · [Folder](./501-600/0538%20Convert%20BST%20to%20Greater%20Tree) |
 | `0543` | Diameter of Binary Tree | 🟢 Easy | Java | [README](./501-600/0543%20Diameter%20of%20Binary%20Tree/README.md) · [Folder](./501-600/0543%20Diameter%20of%20Binary%20Tree) |
+| `0558` | Logical OR of Two Binary Grids Represented as Quad-Trees | 🟡 Medium | Java | [README](./501-600/0558%20Logical%20OR%20of%20Two%20Binary%20Grids%20Represented%20as%20Quad-Trees/README.md) · [Folder](./501-600/0558%20Logical%20OR%20of%20Two%20Binary%20Grids%20Represented%20as%20Quad-Trees) |
+| `0559` | Maximum Depth of N-ary Tree | 🟢 Easy | Java | [README](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree/README.md) · [Folder](./501-600/0559%20Maximum%20Depth%20of%20N-ary%20Tree) |
+| `0563` | Binary Tree Tilt | 🟢 Easy | Java | [README](./501-600/0563%20Binary%20Tree%20Tilt/README.md) · [Folder](./501-600/0563%20Binary%20Tree%20Tilt) |
+| `0572` | Subtree of Another Tree | 🟢 Easy | Java | [README](./501-600/0572%20Subtree%20of%20Another%20Tree/README.md) · [Folder](./501-600/0572%20Subtree%20of%20Another%20Tree) |
+| `0589` | N-ary Tree Preorder Traversal | 🟢 Easy | Java | [README](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal/README.md) · [Folder](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal) |
+| `0590` | N-ary Tree Postorder Traversal | 🟢 Easy | Java | [README](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal/README.md) · [Folder](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal) |
 | `0700` | Search in a Binary Search Tree | 🟢 Easy | Java | [README](./601-700/0700%20Search%20in%20a%20Binary%20Search%20Tree/README.md) · [Folder](./601-700/0700%20Search%20in%20a%20Binary%20Search%20Tree) |
 | `0834` | Sum of Distances in Tree | 🔴 Hard | Java | [README](./801-900/0834%20Sum%20of%20Distances%20in%20Tree/README.md) · [Folder](./801-900/0834%20Sum%20of%20Distances%20in%20Tree) |
 | `0872` | Leaf-Similar Trees | 🟢 Easy | JavaScript | [README](./801-900/0872%20Leaf-Similar%20Trees/README.md) · [Folder](./801-900/0872%20Leaf-Similar%20Trees) |
@@ -2920,7 +2985,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3203` | Find Minimum Diameter After Merging Two Trees | 🔴 Hard | Java | [README](./3201-3300/3203%20Find%20Minimum%20Diameter%20After%20Merging%20Two%20Trees/README.md) · [Folder](./3201-3300/3203%20Find%20Minimum%20Diameter%20After%20Merging%20Two%20Trees) |
 | `3331` | Find Subtree Sizes After Changes | 🟡 Medium | Java | [README](./3301-3400/3331%20Find%20Subtree%20Sizes%20After%20Changes/README.md) · [Folder](./3301-3400/3331%20Find%20Subtree%20Sizes%20After%20Changes) |
 | `3841` | Palindromic Path Queries in a Tree | 🔴 Hard | C++ | [README](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree/README.md) · [Folder](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree) |
-### Greedy (65)
+### Greedy (67)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -2948,6 +3013,8 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0455` | Assign Cookies | 🟢 Easy | Java | [README](./401-500/0455%20Assign%20Cookies/README.md) · [Folder](./401-500/0455%20Assign%20Cookies) |
 | `0502` | IPO | 🔴 Hard | Java | [README](./501-600/0502%20IPO/README.md) · [Folder](./501-600/0502%20IPO) |
 | `0517` | Super Washing Machines | 🔴 Hard | Java | [README](./501-600/0517%20Super%20Washing%20Machines/README.md) · [Folder](./501-600/0517%20Super%20Washing%20Machines) |
+| `0561` | Array Partition | 🟢 Easy | Java | [README](./501-600/0561%20Array%20Partition/README.md) · [Folder](./501-600/0561%20Array%20Partition) |
+| `0581` | Shortest Unsorted Continuous Subarray | 🟡 Medium | Java | [README](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) · [Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
 | `0605` | Can Place Flowers | 🟢 Easy | JavaScript | [README](./601-700/0605%20Can%20Place%20Flowers/README.md) · [Folder](./601-700/0605%20Can%20Place%20Flowers) |
 | `0630` | Course Schedule III | 🔴 Hard | Java | [README](./601-700/0630%20Course%20Schedule%20III/README.md) · [Folder](./601-700/0630%20Course%20Schedule%20III) |
 | `0632` | Smallest Range Covering Elements from K Lists | 🔴 Hard | Java | [README](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists/README.md) · [Folder](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists) |
@@ -2989,7 +3056,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3946` | Maximum Number of Items From Sale I | 🟡 Medium | Java | [README](./3901-4000/3946%20Maximum%20Number%20of%20Items%20From%20Sale%20I/README.md) · [Folder](./3901-4000/3946%20Maximum%20Number%20of%20Items%20From%20Sale%20I) |
 | `3947` | Maximum Number of Items From Sale II | 🟡 Medium | Java | [README](./3901-4000/3947%20Maximum%20Number%20of%20Items%20From%20Sale%20II/README.md) · [Folder](./3901-4000/3947%20Maximum%20Number%20of%20Items%20From%20Sale%20II) |
 | `4000` | Largest Integer With Given Digit Sum | 🟢 Easy | Java | [README](./3901-4000/4000%20Largest%20Integer%20With%20Given%20Digit%20Sum/README.md) · [Folder](./3901-4000/4000%20Largest%20Integer%20With%20Given%20Digit%20Sum) |
-### Matrix (64)
+### Matrix (65)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3023,6 +3090,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0498` | Diagonal Traverse | 🟡 Medium | Java | [README](./401-500/0498%20Diagonal%20Traverse/README.md) · [Folder](./401-500/0498%20Diagonal%20Traverse) |
 | `0529` | Minesweeper | 🟡 Medium | Java | [README](./501-600/0529%20Minesweeper/README.md) · [Folder](./501-600/0529%20Minesweeper) |
 | `0542` | 01 Matrix | 🟡 Medium | Java | [README](./501-600/0542%2001%20Matrix/README.md) · [Folder](./501-600/0542%2001%20Matrix) |
+| `0566` | Reshape the Matrix | 🟢 Easy | Java | [README](./501-600/0566%20Reshape%20the%20Matrix/README.md) · [Folder](./501-600/0566%20Reshape%20the%20Matrix) |
 | `0675` | Cut Off Trees for Golf Event | 🔴 Hard | Java | [README](./601-700/0675%20Cut%20Off%20Trees%20for%20Golf%20Event/README.md) · [Folder](./601-700/0675%20Cut%20Off%20Trees%20for%20Golf%20Event) |
 | `0741` | Cherry Pickup | 🔴 Hard | Java | [README](./701-800/0741%20Cherry%20Pickup/README.md) · [Folder](./701-800/0741%20Cherry%20Pickup) |
 | `0749` | Contain Virus | 🔴 Hard | Java | [README](./701-800/0749%20Contain%20Virus/README.md) · [Folder](./701-800/0749%20Contain%20Virus) |
@@ -3057,7 +3125,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3619` | Count Islands With Total Value Divisible by K | 🟡 Medium | Java | [README](./3601-3700/3619%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K/README.md) · [Folder](./3601-3700/3619%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K) |
 | `3665` | Twisted Mirror Path Count | 🟡 Medium | C++ | [README](./3601-3700/3665%20Twisted%20Mirror%20Path%20Count/README.md) · [Folder](./3601-3700/3665%20Twisted%20Mirror%20Path%20Count) |
 | `3882` | Minimum XOR Path in a Grid | 🟡 Medium | Java | [README](./3801-3900/3882%20Minimum%20XOR%20Path%20in%20a%20Grid/README.md) · [Folder](./3801-3900/3882%20Minimum%20XOR%20Path%20in%20a%20Grid) |
-### Binary Tree (64)
+### Binary Tree (66)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3109,6 +3177,8 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0530` | Minimum Absolute Difference in BST | 🟢 Easy | Java | [README](./501-600/0530%20Minimum%20Absolute%20Difference%20in%20BST/README.md) · [Folder](./501-600/0530%20Minimum%20Absolute%20Difference%20in%20BST) |
 | `0538` | Convert BST to Greater Tree | 🟡 Medium | Java | [README](./501-600/0538%20Convert%20BST%20to%20Greater%20Tree/README.md) · [Folder](./501-600/0538%20Convert%20BST%20to%20Greater%20Tree) |
 | `0543` | Diameter of Binary Tree | 🟢 Easy | Java | [README](./501-600/0543%20Diameter%20of%20Binary%20Tree/README.md) · [Folder](./501-600/0543%20Diameter%20of%20Binary%20Tree) |
+| `0563` | Binary Tree Tilt | 🟢 Easy | Java | [README](./501-600/0563%20Binary%20Tree%20Tilt/README.md) · [Folder](./501-600/0563%20Binary%20Tree%20Tilt) |
+| `0572` | Subtree of Another Tree | 🟢 Easy | Java | [README](./501-600/0572%20Subtree%20of%20Another%20Tree/README.md) · [Folder](./501-600/0572%20Subtree%20of%20Another%20Tree) |
 | `0700` | Search in a Binary Search Tree | 🟢 Easy | Java | [README](./601-700/0700%20Search%20in%20a%20Binary%20Search%20Tree/README.md) · [Folder](./601-700/0700%20Search%20in%20a%20Binary%20Search%20Tree) |
 | `0872` | Leaf-Similar Trees | 🟢 Easy | JavaScript | [README](./801-900/0872%20Leaf-Similar%20Trees/README.md) · [Folder](./801-900/0872%20Leaf-Similar%20Trees) |
 | `0889` | Construct Binary Tree from Preorder and Postorder Traversal | 🟡 Medium | Java | [README](./801-900/0889%20Construct%20Binary%20Tree%20from%20Preorder%20and%20Postorder%20Traversal/README.md) · [Folder](./801-900/0889%20Construct%20Binary%20Tree%20from%20Preorder%20and%20Postorder%20Traversal) |
@@ -3181,7 +3251,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3505` | Minimum Operations to Make Elements Within K Subarrays Equal | 🔴 Hard | Java | [README](./3501-3600/3505%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/README.md) · [Folder](./3501-3600/3505%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal) |
 | `3947` | Maximum Number of Items From Sale II | 🟡 Medium | Java | [README](./3901-4000/3947%20Maximum%20Number%20of%20Items%20From%20Sale%20II/README.md) · [Folder](./3901-4000/3947%20Maximum%20Number%20of%20Items%20From%20Sale%20II) |
 | `3970` | Shortest Path With At Most K Consecutive Identical Characters | 🟡 Medium | Java | [README](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/README.md) · [Folder](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters) |
-### Stack (62)
+### Stack (65)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3217,6 +3287,9 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0488` | Zuma Game | 🔴 Hard | Java | [README](./401-500/0488%20Zuma%20Game/README.md) · [Folder](./401-500/0488%20Zuma%20Game) |
 | `0496` | Next Greater Element I | 🟢 Easy | JavaScript | [README](./401-500/0496%20Next%20Greater%20Element%20I/README.md) · [Folder](./401-500/0496%20Next%20Greater%20Element%20I) |
 | `0503` | Next Greater Element II | 🟡 Medium | Java | [README](./501-600/0503%20Next%20Greater%20Element%20II/README.md) · [Folder](./501-600/0503%20Next%20Greater%20Element%20II) |
+| `0581` | Shortest Unsorted Continuous Subarray | 🟡 Medium | Java | [README](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) · [Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
+| `0589` | N-ary Tree Preorder Traversal | 🟢 Easy | Java | [README](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal/README.md) · [Folder](./501-600/0589%20N-ary%20Tree%20Preorder%20Traversal) |
+| `0590` | N-ary Tree Postorder Traversal | 🟢 Easy | Java | [README](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal/README.md) · [Folder](./501-600/0590%20N-ary%20Tree%20Postorder%20Traversal) |
 | `0591` | Tag Validator | 🔴 Hard | Java | [README](./501-600/0591%20Tag%20Validator/README.md) · [Folder](./501-600/0591%20Tag%20Validator) |
 | `0726` | Number of Atoms | 🔴 Hard | Java | [README](./701-800/0726%20Number%20of%20Atoms/README.md) · [Folder](./701-800/0726%20Number%20of%20Atoms) |
 | `0735` | Asteroid Collision | 🟡 Medium | JavaScript | [README](./701-800/0735%20Asteroid%20Collision/README.md) · [Folder](./701-800/0735%20Asteroid%20Collision) |
@@ -3363,7 +3436,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3376` | Minimum Time to Break Locks I | 🟡 Medium | Java | [README](./3301-3400/3376%20Minimum%20Time%20to%20Break%20Locks%20I/README.md) · [Folder](./3301-3400/3376%20Minimum%20Time%20to%20Break%20Locks%20I) |
 | `3841` | Palindromic Path Queries in a Tree | 🔴 Hard | C++ | [README](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree/README.md) · [Folder](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree) |
 | `3882` | Minimum XOR Path in a Grid | 🟡 Medium | Java | [README](./3801-3900/3882%20Minimum%20XOR%20Path%20in%20a%20Grid/README.md) · [Folder](./3801-3900/3882%20Minimum%20XOR%20Path%20in%20a%20Grid) |
-### Simulation (43)
+### Simulation (45)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3379,6 +3452,8 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0495` | Teemo Attacking | 🟢 Easy | Java | [README](./401-500/0495%20Teemo%20Attacking/README.md) · [Folder](./401-500/0495%20Teemo%20Attacking) |
 | `0498` | Diagonal Traverse | 🟡 Medium | Java | [README](./401-500/0498%20Diagonal%20Traverse/README.md) · [Folder](./401-500/0498%20Diagonal%20Traverse) |
 | `0537` | Complex Number Multiplication | 🟡 Medium | Java | [README](./501-600/0537%20Complex%20Number%20Multiplication/README.md) · [Folder](./501-600/0537%20Complex%20Number%20Multiplication) |
+| `0566` | Reshape the Matrix | 🟢 Easy | Java | [README](./501-600/0566%20Reshape%20the%20Matrix/README.md) · [Folder](./501-600/0566%20Reshape%20the%20Matrix) |
+| `0592` | Fraction Addition and Subtraction | 🟡 Medium | Java | [README](./501-600/0592%20Fraction%20Addition%20and%20Subtraction/README.md) · [Folder](./501-600/0592%20Fraction%20Addition%20and%20Subtraction) |
 | `0735` | Asteroid Collision | 🟡 Medium | JavaScript | [README](./701-800/0735%20Asteroid%20Collision/README.md) · [Folder](./701-800/0735%20Asteroid%20Collision) |
 | `0749` | Contain Virus | 🔴 Hard | Java | [README](./701-800/0749%20Contain%20Virus/README.md) · [Folder](./701-800/0749%20Contain%20Virus) |
 | `0874` | Walking Robot Simulation | 🟡 Medium | Java | [README](./801-900/0874%20Walking%20Robot%20Simulation/README.md) · [Folder](./801-900/0874%20Walking%20Robot%20Simulation) |
@@ -3456,7 +3531,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `2326` | Spiral Matrix IV | 🟡 Medium | Java | [README](./2301-2400/2326%20Spiral%20Matrix%20IV/README.md) · [Folder](./2301-2400/2326%20Spiral%20Matrix%20IV) |
 | `2807` | Insert Greatest Common Divisors in Linked List | 🟡 Medium | JavaScript | [README](./2801-2900/2807%20Insert%20Greatest%20Common%20Divisors%20in%20Linked%20List/README.md) · [Folder](./2801-2900/2807%20Insert%20Greatest%20Common%20Divisors%20in%20Linked%20List) |
 | `3217` | Delete Nodes From Linked List Present in Array | 🟡 Medium | Java | [README](./3201-3300/3217%20Delete%20Nodes%20From%20Linked%20List%20Present%20in%20Array/README.md) · [Folder](./3201-3300/3217%20Delete%20Nodes%20From%20Linked%20List%20Present%20in%20Array) |
-### Sliding Window (41)
+### Sliding Window (42)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3474,6 +3549,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0438` | Find All Anagrams in a String | 🟡 Medium | Java | [README](./401-500/0438%20Find%20All%20Anagrams%20in%20a%20String/README.md) · [Folder](./401-500/0438%20Find%20All%20Anagrams%20in%20a%20String) |
 | `0480` | Sliding Window Median | 🔴 Hard | Java | [README](./401-500/0480%20Sliding%20Window%20Median/README.md) · [Folder](./401-500/0480%20Sliding%20Window%20Median) |
 | `0567` | Permutation in String | 🟡 Medium | JavaScript | [README](./501-600/0567%20Permutation%20in%20String/README.md) · [Folder](./501-600/0567%20Permutation%20in%20String) |
+| `0594` | Longest Harmonious Subsequence | 🟢 Easy | Java | [README](./501-600/0594%20Longest%20Harmonious%20Subsequence/README.md) · [Folder](./501-600/0594%20Longest%20Harmonious%20Subsequence) |
 | `0632` | Smallest Range Covering Elements from K Lists | 🔴 Hard | Java | [README](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists/README.md) · [Folder](./601-700/0632%20Smallest%20Range%20Covering%20Elements%20from%20K%20Lists) |
 | `0643` | Maximum Average Subarray I | 🟢 Easy | JavaScript | [README](./601-700/0643%20Maximum%20Average%20Subarray%20I/README.md) · [Folder](./601-700/0643%20Maximum%20Average%20Subarray%20I) |
 | `0689` | Maximum Sum of 3 Non-Overlapping Subarrays | 🔴 Hard | Java | [README](./601-700/0689%20Maximum%20Sum%20of%203%20Non-Overlapping%20Subarrays/README.md) · [Folder](./601-700/0689%20Maximum%20Sum%20of%203%20Non-Overlapping%20Subarrays) |
@@ -3501,7 +3577,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3411` | Maximum Subarray With Equal Products | 🟢 Easy | Java | [README](./3401-3500/3411%20Maximum%20Subarray%20With%20Equal%20Products/README.md) · [Folder](./3401-3500/3411%20Maximum%20Subarray%20With%20Equal%20Products) |
 | `3420` | Count Non-Decreasing Subarrays After K Operations | 🔴 Hard | Java | [README](./3401-3500/3420%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations/README.md) · [Folder](./3401-3500/3420%20Count%20Non-Decreasing%20Subarrays%20After%20K%20Operations) |
 | `3505` | Minimum Operations to Make Elements Within K Subarrays Equal | 🔴 Hard | Java | [README](./3501-3600/3505%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal/README.md) · [Folder](./3501-3600/3505%20Minimum%20Operations%20to%20Make%20Elements%20Within%20K%20Subarrays%20Equal) |
-### Prefix Sum (41)
+### Prefix Sum (42)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3515,6 +3591,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0523` | Continuous Subarray Sum | 🟡 Medium | Java | [README](./501-600/0523%20Continuous%20Subarray%20Sum/README.md) · [Folder](./501-600/0523%20Continuous%20Subarray%20Sum) |
 | `0525` | Contiguous Array | 🟡 Medium | Java | [README](./501-600/0525%20Contiguous%20Array/README.md) · [Folder](./501-600/0525%20Contiguous%20Array) |
 | `0528` | Random Pick with Weight | 🟡 Medium | Java | [README](./501-600/0528%20Random%20Pick%20with%20Weight/README.md) · [Folder](./501-600/0528%20Random%20Pick%20with%20Weight) |
+| `0560` | Subarray Sum Equals K | 🟡 Medium | Java | [README](./501-600/0560%20Subarray%20Sum%20Equals%20K/README.md) · [Folder](./501-600/0560%20Subarray%20Sum%20Equals%20K) |
 | `0689` | Maximum Sum of 3 Non-Overlapping Subarrays | 🔴 Hard | Java | [README](./601-700/0689%20Maximum%20Sum%20of%203%20Non-Overlapping%20Subarrays/README.md) · [Folder](./601-700/0689%20Maximum%20Sum%20of%203%20Non-Overlapping%20Subarrays) |
 | `0724` | Find Pivot Index | 🟢 Easy | JavaScript | [README](./701-800/0724%20Find%20Pivot%20Index/README.md) · [Folder](./701-800/0724%20Find%20Pivot%20Index) |
 | `0731` | My Calendar II | 🟡 Medium | JavaScript | [README](./701-800/0731%20My%20Calendar%20II/README.md) · [Folder](./701-800/0731%20My%20Calendar%20II) |
@@ -3546,7 +3623,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3361` | Shift Distance Between Two Strings | 🟡 Medium | Python 3 | [README](./3301-3400/3361%20Shift%20Distance%20Between%20Two%20Strings/README.md) · [Folder](./3301-3400/3361%20Shift%20Distance%20Between%20Two%20Strings) |
 | `3362` | Zero Array Transformation III | 🟡 Medium | Python 3 | [README](./3301-3400/3362%20Zero%20Array%20Transformation%20III/README.md) · [Folder](./3301-3400/3362%20Zero%20Array%20Transformation%20III) |
 | `3364` | Minimum Positive Sum Subarray | 🟢 Easy | Java | [README](./3301-3400/3364%20Minimum%20Positive%20Sum%20Subarray/README.md) · [Folder](./3301-3400/3364%20Minimum%20Positive%20Sum%20Subarray) |
-### Graph Theory (34)
+### Graph Theory (35)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3570,6 +3647,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `1462` | Course Schedule IV | 🟡 Medium | Java | [README](./1401-1500/1462%20Course%20Schedule%20IV/README.md) · [Folder](./1401-1500/1462%20Course%20Schedule%20IV) |
 | `1466` | Reorder Routes to Make All Paths Lead to the City Zero | 🟡 Medium | JavaScript | [README](./1401-1500/1466%20Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero/README.md) · [Folder](./1401-1500/1466%20Reorder%20Routes%20to%20Make%20All%20Paths%20Lead%20to%20the%20City%20Zero) |
 | `1976` | Number of Ways to Arrive at Destination | 🟡 Medium | Java | [README](./1901-2000/1976%20Number%20of%20Ways%20to%20Arrive%20at%20Destination/README.md) · [Folder](./1901-2000/1976%20Number%20of%20Ways%20to%20Arrive%20at%20Destination) |
+| `2076` | Process Restricted Friend Requests | 🔴 Hard | Java | [README](./2001-2100/2076%20Process%20Restricted%20Friend%20Requests/README.md) · [Folder](./2001-2100/2076%20Process%20Restricted%20Friend%20Requests) |
 | `2097` | Valid Arrangement of Pairs | 🔴 Hard | Java | [README](./2001-2100/2097%20Valid%20Arrangement%20of%20Pairs/README.md) · [Folder](./2001-2100/2097%20Valid%20Arrangement%20of%20Pairs) |
 | `2115` | Find All Possible Recipes from Given Supplies | 🟡 Medium | Java | [README](./2101-2200/2115%20Find%20All%20Possible%20Recipes%20from%20Given%20Supplies/README.md) · [Folder](./2101-2200/2115%20Find%20All%20Possible%20Recipes%20from%20Given%20Supplies) |
 | `2127` | Maximum Employees to Be Invited to a Meeting | 🔴 Hard | Java | [README](./2101-2200/2127%20Maximum%20Employees%20to%20Be%20Invited%20to%20a%20Meeting/README.md) · [Folder](./2101-2200/2127%20Maximum%20Employees%20to%20Be%20Invited%20to%20a%20Meeting) |
@@ -3584,7 +3662,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3243` | Shortest Distance After Road Addition Queries I | 🟡 Medium | Java | [README](./3201-3300/3243%20Shortest%20Distance%20After%20Road%20Addition%20Queries%20I/README.md) · [Folder](./3201-3300/3243%20Shortest%20Distance%20After%20Road%20Addition%20Queries%20I) |
 | `3377` | Digit Operations to Make Two Integers Equal | 🟡 Medium | Java | [README](./3301-3400/3377%20Digit%20Operations%20to%20Make%20Two%20Integers%20Equal/README.md) · [Folder](./3301-3400/3377%20Digit%20Operations%20to%20Make%20Two%20Integers%20Equal) |
 | `3970` | Shortest Path With At Most K Consecutive Identical Characters | 🟡 Medium | Java | [README](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/README.md) · [Folder](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters) |
-### Counting (28)
+### Counting (29)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3595,6 +3673,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0383` | Ransom Note | 🟢 Easy | Java | [README](./301-400/0383%20Ransom%20Note/README.md) · [Folder](./301-400/0383%20Ransom%20Note) |
 | `0387` | First Unique Character in a String | 🟢 Easy | Java | [README](./301-400/0387%20First%20Unique%20Character%20in%20a%20String/README.md) · [Folder](./301-400/0387%20First%20Unique%20Character%20in%20a%20String) |
 | `0451` | Sort Characters By Frequency | 🟡 Medium | Java | [README](./401-500/0451%20Sort%20Characters%20By%20Frequency/README.md) · [Folder](./401-500/0451%20Sort%20Characters%20By%20Frequency) |
+| `0594` | Longest Harmonious Subsequence | 🟢 Easy | Java | [README](./501-600/0594%20Longest%20Harmonious%20Subsequence/README.md) · [Folder](./501-600/0594%20Longest%20Harmonious%20Subsequence) |
 | `0884` | Uncommon Words from Two Sentences | 🟢 Easy | JavaScript | [README](./801-900/0884%20Uncommon%20Words%20from%20Two%20Sentences/README.md) · [Folder](./801-900/0884%20Uncommon%20Words%20from%20Two%20Sentences) |
 | `1010` | Pairs of Songs With Total Durations Divisible by 60 | 🟡 Medium | Java | [README](./1001-1100/1010%20Pairs%20of%20Songs%20With%20Total%20Durations%20Divisible%20by%2060/README.md) · [Folder](./1001-1100/1010%20Pairs%20of%20Songs%20With%20Total%20Durations%20Divisible%20by%2060) |
 | `1079` | Letter Tile Possibilities | 🟡 Medium | Java | [README](./1001-1100/1079%20Letter%20Tile%20Possibilities/README.md) · [Folder](./1001-1100/1079%20Letter%20Tile%20Possibilities) |
@@ -3734,7 +3813,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `2336` | Smallest Number in Infinite Set | 🟡 Medium | JavaScript | [README](./2301-2400/2336%20Smallest%20Number%20in%20Infinite%20Set/README.md) · [Folder](./2301-2400/2336%20Smallest%20Number%20in%20Infinite%20Set) |
 | `2349` | Design a Number Container System | 🟡 Medium | Java | [README](./2301-2400/2349%20Design%20a%20Number%20Container%20System/README.md) · [Folder](./2301-2400/2349%20Design%20a%20Number%20Container%20System) |
 | `2762` | Continuous Subarrays | 🟡 Medium | Java | [README](./2701-2800/2762%20Continuous%20Subarrays/README.md) · [Folder](./2701-2800/2762%20Continuous%20Subarrays) |
-### Union-Find (21)
+### Union-Find (22)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3752,6 +3831,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0827` | Making A Large Island | 🔴 Hard | Java | [README](./801-900/0827%20Making%20A%20Large%20Island/README.md) · [Folder](./801-900/0827%20Making%20A%20Large%20Island) |
 | `0839` | Similar String Groups | 🔴 Hard | Java | [README](./801-900/0839%20Similar%20String%20Groups/README.md) · [Folder](./801-900/0839%20Similar%20String%20Groups) |
 | `1267` | Count Servers that Communicate | 🟡 Medium | Java | [README](./1201-1300/1267%20Count%20Servers%20that%20Communicate/README.md) · [Folder](./1201-1300/1267%20Count%20Servers%20that%20Communicate) |
+| `2076` | Process Restricted Friend Requests | 🔴 Hard | Java | [README](./2001-2100/2076%20Process%20Restricted%20Friend%20Requests/README.md) · [Folder](./2001-2100/2076%20Process%20Restricted%20Friend%20Requests) |
 | `2493` | Divide Nodes Into the Maximum Number of Groups | 🔴 Hard | Java | [README](./2401-2500/2493%20Divide%20Nodes%20Into%20the%20Maximum%20Number%20of%20Groups/README.md) · [Folder](./2401-2500/2493%20Divide%20Nodes%20Into%20the%20Maximum%20Number%20of%20Groups) |
 | `2658` | Maximum Number of Fish in a Grid | 🟡 Medium | Java | [README](./2601-2700/2658%20Maximum%20Number%20of%20Fish%20in%20a%20Grid/README.md) · [Folder](./2601-2700/2658%20Maximum%20Number%20of%20Fish%20in%20a%20Grid) |
 | `2685` | Count the Number of Complete Components | 🟡 Medium | Java | [README](./2601-2700/2685%20Count%20the%20Number%20of%20Complete%20Components/README.md) · [Folder](./2601-2700/2685%20Count%20the%20Number%20of%20Complete%20Components) |
@@ -3759,7 +3839,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3108` | Minimum Cost Walk in Weighted Graph | 🔴 Hard | Java | [README](./3101-3200/3108%20Minimum%20Cost%20Walk%20in%20Weighted%20Graph/README.md) · [Folder](./3101-3200/3108%20Minimum%20Cost%20Walk%20in%20Weighted%20Graph) |
 | `3378` | Count Connected Components in LCM Graph | 🔴 Hard | Java | [README](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph/README.md) · [Folder](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph) |
 | `3619` | Count Islands With Total Value Divisible by K | 🟡 Medium | Java | [README](./3601-3700/3619%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K/README.md) · [Folder](./3601-3700/3619%20Count%20Islands%20With%20Total%20Value%20Divisible%20by%20K) |
-### Divide and Conquer (25)
+### Divide and Conquer (26)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3786,9 +3866,10 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0395` | Longest Substring with At Least K Repeating Characters | 🟡 Medium | Java | [README](./301-400/0395%20Longest%20Substring%20with%20At%20Least%20K%20Repeating%20Characters/README.md) · [Folder](./301-400/0395%20Longest%20Substring%20with%20At%20Least%20K%20Repeating%20Characters) |
 | `0427` | Construct Quad Tree | 🟡 Medium | Java | [README](./401-500/0427%20Construct%20Quad%20Tree/README.md) · [Folder](./401-500/0427%20Construct%20Quad%20Tree) |
 | `0493` | Reverse Pairs | 🔴 Hard | Java | [README](./401-500/0493%20Reverse%20Pairs/README.md) · [Folder](./401-500/0493%20Reverse%20Pairs) |
+| `0558` | Logical OR of Two Binary Grids Represented as Quad-Trees | 🟡 Medium | Java | [README](./501-600/0558%20Logical%20OR%20of%20Two%20Binary%20Grids%20Represented%20as%20Quad-Trees/README.md) · [Folder](./501-600/0558%20Logical%20OR%20of%20Two%20Binary%20Grids%20Represented%20as%20Quad-Trees) |
 | `0889` | Construct Binary Tree from Preorder and Postorder Traversal | 🟡 Medium | Java | [README](./801-900/0889%20Construct%20Binary%20Tree%20from%20Preorder%20and%20Postorder%20Traversal/README.md) · [Folder](./801-900/0889%20Construct%20Binary%20Tree%20from%20Preorder%20and%20Postorder%20Traversal) |
 | `3841` | Palindromic Path Queries in a Tree | 🔴 Hard | C++ | [README](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree/README.md) · [Folder](./3801-3900/3841%20Palindromic%20Path%20Queries%20in%20a%20Tree) |
-### Monotonic Stack (19)
+### Monotonic Stack (20)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3801,6 +3882,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0456` | 132 Pattern | 🟡 Medium | Java | [README](./401-500/0456%20132%20Pattern/README.md) · [Folder](./401-500/0456%20132%20Pattern) |
 | `0496` | Next Greater Element I | 🟢 Easy | JavaScript | [README](./401-500/0496%20Next%20Greater%20Element%20I/README.md) · [Folder](./401-500/0496%20Next%20Greater%20Element%20I) |
 | `0503` | Next Greater Element II | 🟡 Medium | Java | [README](./501-600/0503%20Next%20Greater%20Element%20II/README.md) · [Folder](./501-600/0503%20Next%20Greater%20Element%20II) |
+| `0581` | Shortest Unsorted Continuous Subarray | 🟡 Medium | Java | [README](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray/README.md) · [Folder](./501-600/0581%20Shortest%20Unsorted%20Continuous%20Subarray) |
 | `0739` | Daily Temperatures | 🟡 Medium | Java | [README](./701-800/0739%20Daily%20Temperatures/README.md) · [Folder](./701-800/0739%20Daily%20Temperatures) |
 | `0768` | Max Chunks To Make Sorted II | 🔴 Hard | Java | [README](./701-800/0768%20Max%20Chunks%20To%20Make%20Sorted%20II/README.md) · [Folder](./701-800/0768%20Max%20Chunks%20To%20Make%20Sorted%20II) |
 | `0769` | Max Chunks To Make Sorted | 🟡 Medium | Java | [README](./701-800/0769%20Max%20Chunks%20To%20Make%20Sorted/README.md) · [Folder](./701-800/0769%20Max%20Chunks%20To%20Make%20Sorted) |
@@ -3910,13 +3992,14 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3377` | Digit Operations to Make Two Integers Equal | 🟡 Medium | Java | [README](./3301-3400/3377%20Digit%20Operations%20to%20Make%20Two%20Integers%20Equal/README.md) · [Folder](./3301-3400/3377%20Digit%20Operations%20to%20Make%20Two%20Integers%20Equal) |
 | `3970` | Shortest Path With At Most K Consecutive Identical Characters | 🟡 Medium | Java | [README](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/README.md) · [Folder](./3901-4000/3970%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters) |
 
-### String Matching (8)
+### String Matching (9)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
 | `0028` | Find the Index of the First Occurrence in a String | 🟢 Easy | Java | [README](./1-100/0028%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String/README.md) · [Folder](./1-100/0028%20Find%20the%20Index%20of%20the%20First%20Occurrence%20in%20a%20String) |
 | `0214` | Shortest Palindrome | 🔴 Hard | JavaScript | [README](./201-300/0214%20Shortest%20Palindrome/README.md) · [Folder](./201-300/0214%20Shortest%20Palindrome) |
 | `0459` | Repeated Substring Pattern | 🟢 Easy | Java | [README](./401-500/0459%20Repeated%20Substring%20Pattern/README.md) · [Folder](./401-500/0459%20Repeated%20Substring%20Pattern) |
+| `0572` | Subtree of Another Tree | 🟢 Easy | Java | [README](./501-600/0572%20Subtree%20of%20Another%20Tree/README.md) · [Folder](./501-600/0572%20Subtree%20of%20Another%20Tree) |
 | `0796` | Rotate String | 🟢 Easy | Java | [README](./701-800/0796%20Rotate%20String/README.md) · [Folder](./701-800/0796%20Rotate%20String) |
 | `1408` | String Matching in an Array | 🟢 Easy | Java | [README](./1401-1500/1408%20String%20Matching%20in%20an%20Array/README.md) · [Folder](./1401-1500/1408%20String%20Matching%20in%20an%20Array) |
 | `1455` | Check If a Word Occurs As a Prefix of Any Word in a Sentence | 🟢 Easy | Java | [README](./1401-1500/1455%20Check%20If%20a%20Word%20Occurs%20As%20a%20Prefix%20of%20Any%20Word%20in%20a%20Sentence/README.md) · [Folder](./1401-1500/1455%20Check%20If%20a%20Word%20Occurs%20As%20a%20Prefix%20of%20Any%20Word%20in%20a%20Sentence) |
@@ -3983,7 +4066,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `3377` | Digit Operations to Make Two Integers Equal | 🟡 Medium | Java | [README](./3301-3400/3377%20Digit%20Operations%20to%20Make%20Two%20Integers%20Equal/README.md) · [Folder](./3301-3400/3377%20Digit%20Operations%20to%20Make%20Two%20Integers%20Equal) |
 | `3378` | Count Connected Components in LCM Graph | 🔴 Hard | Java | [README](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph/README.md) · [Folder](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph) |
 | `3411` | Maximum Subarray With Equal Products | 🟢 Easy | Java | [README](./3401-3500/3411%20Maximum%20Subarray%20With%20Equal%20Products/README.md) · [Folder](./3401-3500/3411%20Maximum%20Subarray%20With%20Equal%20Products) |
-### Geometry (6)
+### Geometry (7)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -3993,7 +4076,8 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0391` | Perfect Rectangle | 🔴 Hard | Java | [README](./301-400/0391%20Perfect%20Rectangle/README.md) · [Folder](./301-400/0391%20Perfect%20Rectangle) |
 | `0478` | Generate Random Point in a Circle | 🟡 Medium | Java | [README](./401-500/0478%20Generate%20Random%20Point%20in%20a%20Circle/README.md) · [Folder](./401-500/0478%20Generate%20Random%20Point%20in%20a%20Circle) |
 | `0587` | Erect the Fence | 🔴 Hard | Java | [README](./501-600/0587%20Erect%20the%20Fence/README.md) · [Folder](./501-600/0587%20Erect%20the%20Fence) |
-### Hash Function (7)
+| `0593` | Valid Square | 🟡 Medium | Java | [README](./501-600/0593%20Valid%20Square/README.md) · [Folder](./501-600/0593%20Valid%20Square) |
+### Hash Function (8)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -4001,6 +4085,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0214` | Shortest Palindrome | 🔴 Hard | JavaScript | [README](./201-300/0214%20Shortest%20Palindrome/README.md) · [Folder](./201-300/0214%20Shortest%20Palindrome) |
 | `0336` | Palindrome Pairs | 🔴 Hard | Java | [README](./301-400/0336%20Palindrome%20Pairs/README.md) · [Folder](./301-400/0336%20Palindrome%20Pairs) |
 | `0535` | Encode and Decode TinyURL | 🟡 Medium | Java | [README](./501-600/0535%20Encode%20and%20Decode%20TinyURL/README.md) · [Folder](./501-600/0535%20Encode%20and%20Decode%20TinyURL) |
+| `0572` | Subtree of Another Tree | 🟢 Easy | Java | [README](./501-600/0572%20Subtree%20of%20Another%20Tree/README.md) · [Folder](./501-600/0572%20Subtree%20of%20Another%20Tree) |
 | `2261` | K Divisible Elements Subarrays | 🟡 Medium | Java | [README](./2201-2300/2261%20K%20Divisible%20Elements%20Subarrays/README.md) · [Folder](./2201-2300/2261%20K%20Divisible%20Elements%20Subarrays) |
 | `3042` | Count Prefix and Suffix Pairs I | 🟢 Easy | Java | [README](./3001-3100/3042%20Count%20Prefix%20and%20Suffix%20Pairs%20I/README.md) · [Folder](./3001-3100/3042%20Count%20Prefix%20and%20Suffix%20Pairs%20I) |
 | `3934` | Smallest Unique Subarray | 🔴 Hard | Python 3 | [README](./3901-4000/3934%20Smallest%20Unique%20Subarray/README.md) · [Folder](./3901-4000/3934%20Smallest%20Unique%20Subarray) |
@@ -4054,20 +4139,22 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `1976` | Number of Ways to Arrive at Destination | 🟡 Medium | Java | [README](./1901-2000/1976%20Number%20of%20Ways%20to%20Arrive%20at%20Destination/README.md) · [Folder](./1901-2000/1976%20Number%20of%20Ways%20to%20Arrive%20at%20Destination) |
 | `2290` | Minimum Obstacle Removal to Reach Corner | 🔴 Hard | Java | [README](./2201-2300/2290%20Minimum%20Obstacle%20Removal%20to%20Reach%20Corner/README.md) · [Folder](./2201-2300/2290%20Minimum%20Obstacle%20Removal%20to%20Reach%20Corner) |
 
-### Euclidean Algorithm (4)
+### Euclidean Algorithm (5)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
 | `0149` | Max Points on a Line | 🔴 Hard | Java | [README](./101-200/0149%20Max%20Points%20on%20a%20Line/README.md) · [Folder](./101-200/0149%20Max%20Points%20on%20a%20Line) |
 | `0365` | Water and Jug Problem | 🟡 Medium | Java | [README](./301-400/0365%20Water%20and%20Jug%20Problem/README.md) · [Folder](./301-400/0365%20Water%20and%20Jug%20Problem) |
+| `0592` | Fraction Addition and Subtraction | 🟡 Medium | Java | [README](./501-600/0592%20Fraction%20Addition%20and%20Subtraction/README.md) · [Folder](./501-600/0592%20Fraction%20Addition%20and%20Subtraction) |
 | `1071` | Greatest Common Divisor of Strings | 🟢 Easy | JavaScript | [README](./1001-1100/1071%20Greatest%20Common%20Divisor%20of%20Strings/README.md) · [Folder](./1001-1100/1071%20Greatest%20Common%20Divisor%20of%20Strings) |
 | `3378` | Count Connected Components in LCM Graph | 🔴 Hard | Java | [README](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph/README.md) · [Folder](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph) |
-### Greatest Common Divisor (4)
+### Greatest Common Divisor (5)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
 | `0149` | Max Points on a Line | 🔴 Hard | Java | [README](./101-200/0149%20Max%20Points%20on%20a%20Line/README.md) · [Folder](./101-200/0149%20Max%20Points%20on%20a%20Line) |
 | `0365` | Water and Jug Problem | 🟡 Medium | Java | [README](./301-400/0365%20Water%20and%20Jug%20Problem/README.md) · [Folder](./301-400/0365%20Water%20and%20Jug%20Problem) |
+| `0592` | Fraction Addition and Subtraction | 🟡 Medium | Java | [README](./501-600/0592%20Fraction%20Addition%20and%20Subtraction/README.md) · [Folder](./501-600/0592%20Fraction%20Addition%20and%20Subtraction) |
 | `1071` | Greatest Common Divisor of Strings | 🟢 Easy | JavaScript | [README](./1001-1100/1071%20Greatest%20Common%20Divisor%20of%20Strings/README.md) · [Folder](./1001-1100/1071%20Greatest%20Common%20Divisor%20of%20Strings) |
 | `3378` | Count Connected Components in LCM Graph | 🔴 Hard | Java | [README](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph/README.md) · [Folder](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph) |
 ### Longest Increasing Subsequence (3)
@@ -4137,7 +4224,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0430` | Flatten a Multilevel Doubly Linked List | 🟡 Medium | Java | [README](./401-500/0430%20Flatten%20a%20Multilevel%20Doubly%20Linked%20List/README.md) · [Folder](./401-500/0430%20Flatten%20a%20Multilevel%20Doubly%20Linked%20List) |
 | `0432` | All O`one Data Structure | 🔴 Hard | JavaScript | [README](./401-500/0432%20All%20O%60one%20Data%20Structure/README.md) · [Folder](./401-500/0432%20All%20O%60one%20Data%20Structure) |
 | `0460` | LFU Cache | 🔴 Hard | Java | [README](./401-500/0460%20LFU%20Cache/README.md) · [Folder](./401-500/0460%20LFU%20Cache) |
-### DP on Trees (6)
+### DP on Trees (7)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
@@ -4145,6 +4232,7 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | `0337` | House Robber III | 🟡 Medium | Java | [README](./301-400/0337%20House%20Robber%20III/README.md) · [Folder](./301-400/0337%20House%20Robber%20III) |
 | `0508` | Most Frequent Subtree Sum | 🟡 Medium | Java | [README](./501-600/0508%20Most%20Frequent%20Subtree%20Sum/README.md) · [Folder](./501-600/0508%20Most%20Frequent%20Subtree%20Sum) |
 | `0543` | Diameter of Binary Tree | 🟢 Easy | Java | [README](./501-600/0543%20Diameter%20of%20Binary%20Tree/README.md) · [Folder](./501-600/0543%20Diameter%20of%20Binary%20Tree) |
+| `0563` | Binary Tree Tilt | 🟢 Easy | Java | [README](./501-600/0563%20Binary%20Tree%20Tilt/README.md) · [Folder](./501-600/0563%20Binary%20Tree%20Tilt) |
 | `0834` | Sum of Distances in Tree | 🔴 Hard | Java | [README](./801-900/0834%20Sum%20of%20Distances%20in%20Tree/README.md) · [Folder](./801-900/0834%20Sum%20of%20Distances%20in%20Tree) |
 | `1372` | Longest ZigZag Path in a Binary Tree | 🟡 Medium | Java | [README](./1301-1400/1372%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree/README.md) · [Folder](./1301-1400/1372%20Longest%20ZigZag%20Path%20in%20a%20Binary%20Tree) |
 ### Eulerian Circuit (3)
@@ -4366,10 +4454,11 @@ Every topic entry below uses **verified official LeetCode `topicTags`**. Problem
 | :---: | :--- | :---: | :---: | :--- |
 | `3378` | Count Connected Components in LCM Graph | 🔴 Hard | Java | [README](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph/README.md) · [Folder](./3301-3400/3378%20Count%20Connected%20Components%20in%20LCM%20Graph) |
 
-### Longest Common Subsequence (2)
+### Longest Common Subsequence (3)
 
 | ID | Problem Title | Difficulty | Language | Documentation |
 | :---: | :--- | :---: | :--- | :--- |
+| `0583` | Delete Operation for Two Strings | 🟡 Medium | Java | [README](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings/README.md) · [Folder](./501-600/0583%20Delete%20Operation%20for%20Two%20Strings) |
 | `1092` | Shortest Common Supersequence | 🔴 Hard | Java | [README](./1001-1100/1092%20Shortest%20Common%20Supersequence/README.md) · [Folder](./1001-1100/1092%20Shortest%20Common%20Supersequence) |
 | `1143` | Longest Common Subsequence | 🟡 Medium | JavaScript | [README](./1101-1200/1143%20Longest%20Common%20Subsequence/README.md) · [Folder](./1101-1200/1143%20Longest%20Common%20Subsequence) |
 ### Lowest Common Ancestor (2)
