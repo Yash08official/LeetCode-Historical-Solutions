@@ -1,14 +1,14 @@
 # 🚀 LeetCode Historical Solutions — DSA Learning & Reference Library
 
-[![Problems Solved](https://img.shields.io/badge/Problems_Solved-916-2ea44f?style=for-the-badge&logo=leetcode)](./INDEX.md)
+[![Problems Solved](https://img.shields.io/badge/Problems_Solved-939-2ea44f?style=for-the-badge&logo=leetcode)](./INDEX.md)
 [![Easy](https://img.shields.io/badge/Easy-252-00b8a3?style=for-the-badge)](./INDEX.md)
-[![Medium](https://img.shields.io/badge/Medium-499-ffc01e?style=for-the-badge)](./INDEX.md)
+[![Medium](https://img.shields.io/badge/Medium-522-ffc01e?style=for-the-badge)](./INDEX.md)
 [![Hard](https://img.shields.io/badge/Hard-165-ff375f?style=for-the-badge)](./INDEX.md)
 [![Languages](https://img.shields.io/badge/Languages-7-007ec6?style=for-the-badge)](#-programming-languages-available)
 [![GitHub Profile](https://img.shields.io/badge/GitHub-Yash08official-181717?style=for-the-badge&logo=github)](https://github.com/Yash08official)
 [![LeetCode Profile](https://img.shields.io/badge/LeetCode-yashwasankar008-ffa116?style=for-the-badge&logo=leetcode)](https://leetcode.com/u/yashwasankar008/)
 
-Welcome to **LeetCode Historical Solutions**, a structured, textbook-style **Data Structures, Algorithms, SQL, and JavaScript Reference Library** containing **916 solved LeetCode problems** with original source implementations and comprehensive per-problem technical documentation.
+Welcome to **LeetCode Historical Solutions**, a structured, textbook-style **Data Structures, Algorithms, SQL, and JavaScript Reference Library** containing **939 solved LeetCode problems** with original source implementations and comprehensive per-problem technical documentation.
 
 👉 **[Browse the Complete Problem & Topic Index (`INDEX.md`)](./INDEX.md)**
 
@@ -38,27 +38,27 @@ Each folder in this repository marks a concrete milestone—from foundational ha
 
 | Difficulty | Solved Count | Percentage |
 | :--- | :---: | :---: |
-| 🟢 **Easy** | **252** | 27.51% |
-| 🟡 **Medium** | **499** | 54.48% |
-| 🔴 **Hard** | **165** | 18.01% |
-| **Total Verified Problems** | **916** | **100.00%** |
+| 🟢 **Easy** | **252** | 26.84% |
+| 🟡 **Medium** | **522** | 55.59% |
+| 🔴 **Hard** | **165** | 17.57% |
+| **Total Verified Problems** | **939** | **100.00%** |
 
 ---
 
 ## 💻 Programming Languages Available
 
-All **916** original solution files are preserved untouched across **7** languages:
+All **939** original solution files are preserved untouched across **7** languages:
 
 | Language | Extension | Solutions | Share | Primary Problem Domains |
 | :--- | :---: | :---: | :---: | :--- |
-| **Java** | `.java` | **648** | 70.74% | Core DSA, Graphs, Trees, Dynamic Programming, Heaps, Contest Problems |
-| **JavaScript** | `.js` | **193** | 21.07% | Core DSA, Strings/Arrays, Closures, Promises, Functional Utilities |
-| **SQL (MySQL)** | `.sql` | **61** | 6.66% | Relational Joins, Window Functions, Aggregations, Subqueries |
-| **Python 3** | `.py` | **6** | 0.65% | Simulation, String Cost Shifts, Segment Trees, Grid DP, Binary Search Trees |
-| **C++** | `.cpp` | **3** | 0.33% | Sweep-Line Geometry, Grid Path Counting, Heavy-Light / Tree Queries |
+| **Java** | `.java` | **670** | 71.35% | Core DSA, Graphs, Trees, Dynamic Programming, Heaps, Contest Problems |
+| **JavaScript** | `.js` | **193** | 20.55% | Core DSA, Strings/Arrays, Closures, Promises, Functional Utilities |
+| **SQL (MySQL)** | `.sql` | **62** | 6.60% | Relational Joins, Window Functions, Aggregations, Subqueries |
+| **Python 3** | `.py` | **6** | 0.64% | Simulation, String Cost Shifts, Segment Trees, Grid DP, Binary Search Trees |
+| **C++** | `.cpp` | **3** | 0.32% | Sweep-Line Geometry, Grid Path Counting, Heavy-Light / Tree Queries |
 | **TypeScript** | `.ts` | **1** | 0.11% | Typed Matrix Frequency Analysis (`2965`) |
-| **Bash** | `.sh` | **4** | 0.44% | Stream Processing, Text File Manipulation, Unix Utilities (`0195`) |
-| **Total** | — | **916** | **100.00%** | — |
+| **Bash** | `.sh` | **4** | 0.43% | Stream Processing, Text File Manipulation, Unix Utilities (`0195`) |
+| **Total** | — | **939** | **100.00%** | — |
 
 ---
 
@@ -103,14 +103,14 @@ LeetCode-Historical-Solutions/
 | [`301-400/`](./301-400) | **73** | 14 | 44 | 15 | [View in INDEX](./INDEX.md#range-301-400-73-problems) |
 | [`401-500/`](./401-500) | **82** | 21 | 45 | 16 | [View in INDEX](./INDEX.md#range-401-500-82-problems) |
 | [`501-600/`](./501-600) | **75** | 29 | 37 | 9 | [View in INDEX](./INDEX.md#range-501-600-75-problems) |
-| [`601-700/`](./601-700) | **25** | 6 | 6 | 13 | [View in INDEX](./INDEX.md#range-601-700-25-problems) |
+| [`601-700/`](./601-700) | **47** | 6 | 28 | 13 | [View in INDEX](./INDEX.md#range-601-700-47-problems) |
 | [`701-800/`](./701-800) | **32** | 3 | 8 | 21 | [View in INDEX](./INDEX.md#range-701-800-32-problems) |
 | [`801-900/`](./801-900) | **23** | 2 | 7 | 14 | [View in INDEX](./INDEX.md#range-801-900-23-problems) |
 | [`901-1000/`](./901-1000) | **10** | 2 | 7 | 1 | [View in INDEX](./INDEX.md#range-901-1000-10-problems) |
 | [`1001-1100/`](./1001-1100) | **21** | 7 | 11 | 3 | [View in INDEX](./INDEX.md#range-1001-1100-21-problems) |
 | [`1101-1200/`](./1101-1200) | **9** | 3 | 5 | 1 | [View in INDEX](./INDEX.md#range-1101-1200-9-problems) |
 | [`1201-1300/`](./1201-1300) | **10** | 4 | 6 | 0 | [View in INDEX](./INDEX.md#range-1201-1300-10-problems) |
-| [`1301-1400/`](./1301-1400) | **17** | 5 | 11 | 1 | [View in INDEX](./INDEX.md#range-1301-1400-17-problems) |
+| [`1301-1400/`](./1301-1400) | **18** | 5 | 12 | 1 | [View in INDEX](./INDEX.md#range-1301-1400-18-problems) |
 | [`1401-1500/`](./1401-1500) | **16** | 8 | 8 | 0 | [View in INDEX](./INDEX.md#range-1401-1500-16-problems) |
 | [`1501-1600/`](./1501-1600) | **9** | 4 | 5 | 0 | [View in INDEX](./INDEX.md#range-1501-1600-9-problems) |
 | [`1601-1700/`](./1601-1700) | **12** | 7 | 2 | 3 | [View in INDEX](./INDEX.md#range-1601-1700-12-problems) |
