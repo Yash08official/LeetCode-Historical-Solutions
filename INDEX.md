@@ -1,6 +1,6 @@
 # 📚 LeetCode Solutions — Complete Problem & Topic Index
 
-Complete navigation index for all **939** solved LeetCode problems in this repository (**252** Easy · **522** Medium · **165** Hard), organized both **by Numeric Problem Range** and **by Verified Topic / Tag**.
+Repository-tree audit: **1,031 archived problem folders** across **41 numeric ranges**. This detailed searchable index currently catalogs **939 problem entries** (**252** Easy · **522** Medium · **165** Hard) with difficulty/topic metadata. The folder count and index-entry count are different: additional archived solution folders still need full catalog metadata.
 
 ⬅️ **[Back to Root README](./README.md)**
 
