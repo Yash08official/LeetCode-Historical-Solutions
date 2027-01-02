@@ -59,7 +59,7 @@ Repository-tree audit: **1,031 archived problem folders** across **41 numeric ra
 | **[4001-4100](#range-4001-4100-2-problems)** | **2** | [`4001-4100/`](./4001-4100) |
 | **[4101-4200](#range-4101-4200-6-problems)** | **6** | [`4101-4200/`](./4101-4200) |
 
-**Archive structure totals:** 1031 problem folders. **Problem-level README audit:** 1015 present, 16 missing at the time of this update.
+**Archive structure totals:** **1,031** problem folders. **Problem-level README audit:** **1,031 present, 0 missing**.
 
 ---
 
