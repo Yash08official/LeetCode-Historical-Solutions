@@ -34,14 +34,16 @@ Each folder in this repository marks a concrete milestone—from foundational ha
 
 ## 📊 Repository Statistics
 
-### Difficulty Breakdown
+### Difficulty Breakdown (939 Entries in the Existing Searchable Index)
 
-| Difficulty | Solved Count | Percentage |
+These difficulty totals describe the **939 entries currently cataloged in the detailed index**, not all 1,031 problem folders in the archive. The archive has additional folders whose full index metadata still needs reconciliation.
+
+| Difficulty | Indexed Count | Percentage |
 | :--- | :---: | :---: |
 | 🟢 **Easy** | **252** | 26.84% |
 | 🟡 **Medium** | **522** | 55.59% |
 | 🔴 **Hard** | **165** | 17.57% |
-| **Total Verified Problems** | **939** | **100.00%** |
+| **Total indexed entries** | **939** | **100.00%** |
 
 ---
 
