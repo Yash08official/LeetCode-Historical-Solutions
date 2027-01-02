@@ -144,7 +144,7 @@ The table below reports **actual problem-folder counts from the repository tree*
 | [`4001-4100/`](./4001-4100) | **2** | [Open range](./4001-4100) |
 | [`4101-4200/`](./4101-4200) | **6** | [Open range](./4101-4200) |
 
-**Archive audit:** 1031 problem folders; 1015 folders currently have a problem-level README; 16 folders still need one.
+**Archive audit:** **1,031** problem folders; **1,015** folders currently have a problem-level README; **16** folders still need one. The searchable index currently catalogs **939** entries.
 ---
 
 ## 🧭 How to Navigate the Repository
